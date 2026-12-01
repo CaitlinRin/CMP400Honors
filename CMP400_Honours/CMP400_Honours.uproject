@@ -1,8 +1,18 @@
 {
 	"FileVersion": 3,
-	"EngineAssociation": "{A2EEEBA9-4F0E-638F-C8CD-C695C47CF1EE}",
+	"EngineAssociation": "{762B1977-4C58-0640-B139-58A457B110FB}",
 	"Category": "",
 	"Description": "",
+	"Modules": [
+		{
+			"Name": "CMP400_Honours",
+			"Type": "Runtime",
+			"LoadingPhase": "Default",
+			"AdditionalDependencies": [
+				"Niagara"
+			]
+		}
+	],
 	"Plugins": [
 		{
 			"Name": "ModelingToolsEditorMode",

@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\2301348\\Documents\\CMP400Honors\\CMP400_Honours\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{70973460-B9B7-388B-A088-45987AF13141}|Intermediate\\ProjectFiles\\CMP400_Honours.vcxproj|C:\\Users\\2301348\\Documents\\CMP400Honors\\CMP400_Honours\\Source\\CMP400_Honours\\NiagaraTornado.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{70973460-B9B7-388B-A088-45987AF13141}|Intermediate\\ProjectFiles\\CMP400_Honours.vcxproj|solutionrelative:Source\\CMP400_Honours\\NiagaraTornado.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70973460-B9B7-388B-A088-45987AF13141}|Intermediate\\ProjectFiles\\CMP400_Honours.vcxproj|C:\\Users\\2301348\\Documents\\CMP400Honors\\CMP400_Honours\\Source\\CMP400_Honours\\NiagaraTornado.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{70973460-B9B7-388B-A088-45987AF13141}|Intermediate\\ProjectFiles\\CMP400_Honours.vcxproj|solutionrelative:Source\\CMP400_Honours\\NiagaraTornado.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NiagaraTornado.cpp",
+              "DocumentMoniker": "C:\\Users\\2301348\\Documents\\CMP400Honors\\CMP400_Honours\\Source\\CMP400_Honours\\NiagaraTornado.cpp",
+              "RelativeDocumentMoniker": "Source\\CMP400_Honours\\NiagaraTornado.cpp",
+              "ToolTip": "C:\\Users\\2301348\\Documents\\CMP400Honors\\CMP400_Honours\\Source\\CMP400_Honours\\NiagaraTornado.cpp",
+              "RelativeToolTip": "Source\\CMP400_Honours\\NiagaraTornado.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-01T16:22:52.771Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NiagaraTornado.h",
+              "DocumentMoniker": "C:\\Users\\2301348\\Documents\\CMP400Honors\\CMP400_Honours\\Source\\CMP400_Honours\\NiagaraTornado.h",
+              "RelativeDocumentMoniker": "Source\\CMP400_Honours\\NiagaraTornado.h",
+              "ToolTip": "C:\\Users\\2301348\\Documents\\CMP400Honors\\CMP400_Honours\\Source\\CMP400_Honours\\NiagaraTornado.h",
+              "RelativeToolTip": "Source\\CMP400_Honours\\NiagaraTornado.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-01T16:22:51.089Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

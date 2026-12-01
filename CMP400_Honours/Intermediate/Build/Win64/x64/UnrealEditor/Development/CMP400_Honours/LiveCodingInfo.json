@@ -1,0 +1,9 @@
+{
+	"RemapUnityFiles": 
+	{
+		"Module.CMP400_Honours.gen.cpp.obj": [
+			"CMP400_Honours.init.gen.cpp.obj",
+			"NiagaraTornado.gen.cpp.obj"
+		]
+	}
+}

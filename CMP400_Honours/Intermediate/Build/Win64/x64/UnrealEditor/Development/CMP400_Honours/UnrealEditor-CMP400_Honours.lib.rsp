@@ -1,0 +1,15 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/DEF
+/NAME:"UnrealEditor-CMP400_Honours.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"C:/Users/2301348/Documents/CMP400Honors/CMP400_Honours/Intermediate/Build/Win64/x64/CMP400_HonoursEditor/Development/UnrealEd/SharedPCH.UnrealEd.Project.ValApi.ValExpApi.Cpp20.InclOrderUnreal5_4.h.obj"
+"C:/Users/2301348/Documents/CMP400Honors/CMP400_Honours/Intermediate/Build/Win64/x64/UnrealEditor/Development/CMP400_Honours/Module.CMP400_Honours.gen.cpp.obj"
+"C:/Users/2301348/Documents/CMP400Honors/CMP400_Honours/Intermediate/Build/Win64/x64/UnrealEditor/Development/CMP400_Honours/CMP400_Honours.cpp.obj"
+"C:/Users/2301348/Documents/CMP400Honors/CMP400_Honours/Intermediate/Build/Win64/x64/UnrealEditor/Development/CMP400_Honours/NiagaraTornado.cpp.obj"
+"C:/Users/2301348/Documents/CMP400Honors/CMP400_Honours/Intermediate/Build/Win64/x64/UnrealEditor/Development/CMP400_Honours/PerModuleInline.gen.cpp.obj"
+"C:/Users/2301348/Documents/CMP400Honors/CMP400_Honours/Intermediate/Build/Win64/x64/UnrealEditor/Development/CMP400_Honours/Default.rc2.res"
+/OUT:"C:/Users/2301348/Documents/CMP400Honors/CMP400_Honours/Intermediate/Build/Win64/x64/UnrealEditor/Development/CMP400_Honours/UnrealEditor-CMP400_Honours.lib"

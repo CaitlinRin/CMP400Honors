@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "CMP400_Honours",
+			"Path": "..\\Source\\CMP400_Honours.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "CMP400_HonoursEditor",
+			"Path": "..\\Source\\CMP400_HonoursEditor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}

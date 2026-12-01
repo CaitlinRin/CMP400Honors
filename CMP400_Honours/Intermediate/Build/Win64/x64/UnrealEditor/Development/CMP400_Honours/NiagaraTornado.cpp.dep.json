@@ -1,0 +1,17 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\2301348\\documents\\cmp400honors\\cmp400_honours\\source\\cmp400_honours\\niagaratornado.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\users\\2301348\\documents\\cmp400honors\\cmp400_honours\\intermediate\\build\\win64\\x64\\cmp400_honourseditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.valexpapi.cpp20.inclorderunreal5_4.h.pch",
+        "Includes": [
+            "c:\\users\\2301348\\documents\\cmp400honors\\cmp400_honours\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\cmp400_honours\\definitions.cmp400_honours.h",
+            "c:\\users\\2301348\\documents\\cmp400honors\\cmp400_honours\\source\\cmp400_honours\\niagaratornado.h",
+            "c:\\program files\\epic games\\ue_5.7\\engine\\plugins\\fx\\niagara\\source\\niagara\\public\\niagaraactor.h",
+            "c:\\program files\\epic games\\ue_5.7\\engine\\plugins\\fx\\niagara\\intermediate\\build\\win64\\unrealeditor\\inc\\niagara\\uht\\niagaraactor.generated.h",
+            "c:\\users\\2301348\\documents\\cmp400honors\\cmp400_honours\\intermediate\\build\\win64\\unrealeditor\\inc\\cmp400_honours\\uht\\niagaratornado.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

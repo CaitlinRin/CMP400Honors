@@ -1,0 +1,14 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\2301348\\documents\\cmp400honors\\cmp400_honours\\source\\cmp400_honours\\cmp400_honours.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\users\\2301348\\documents\\cmp400honors\\cmp400_honours\\intermediate\\build\\win64\\x64\\cmp400_honourseditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.valexpapi.cpp20.inclorderunreal5_4.h.pch",
+        "Includes": [
+            "c:\\users\\2301348\\documents\\cmp400honors\\cmp400_honours\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\cmp400_honours\\definitions.cmp400_honours.h",
+            "c:\\users\\2301348\\documents\\cmp400honors\\cmp400_honours\\source\\cmp400_honours\\cmp400_honours.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

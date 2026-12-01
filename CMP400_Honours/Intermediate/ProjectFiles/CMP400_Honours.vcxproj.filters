@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <None Include="..\..\CMP400_Honours.uproject" />
+    <Filter Include="Config">
+      <UniqueIdentifier>{FA535FFB-25E1-3D20-B416-52F9BE21E06E}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Config\DefaultEditor.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEngine.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultGame.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultInput.ini">
+      <Filter>Config</Filter>
+    </None>
+    <Filter Include="Source">
+      <UniqueIdentifier>{F31BBDD1-B3E8-3BCC-9652-680E16935819}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\CMP400_Honours.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\Source\CMP400_HonoursEditor.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <Filter Include="Source\CMP400_Honours">
+      <UniqueIdentifier>{0EC2E677-5C36-30C3-8CD2-B75AC7ED3FC2}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\CMP400_Honours\CMP400_Honours.Build.cs">
+      <Filter>Source\CMP400_Honours</Filter>
+    </None>
+    <ClCompile Include="..\..\Source\CMP400_Honours\CMP400_Honours.cpp">
+      <Filter>Source\CMP400_Honours</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\CMP400_Honours\CMP400_Honours.h">
+      <Filter>Source\CMP400_Honours</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\CMP400_Honours\NiagaraTornado.cpp">
+      <Filter>Source\CMP400_Honours</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\CMP400_Honours\NiagaraTornado.h">
+      <Filter>Source\CMP400_Honours</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

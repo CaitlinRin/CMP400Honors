@@ -1,0 +1,17 @@
+[25780:23460:1201/162654.188:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[25780:27988:1201/162654.453:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[25780:23460:1201/162654.537:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[30776:30780:1201/162710.779:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-92CDAF3EEA16B24FE83B46E95D23A198 will be ignored
+[25780:23460:1201/163844.421:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[25780:23460:1201/163849.480:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[25780:23460:1201/163854.484:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[25780:23460:1201/163859.553:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[25780:23460:1201/163904.610:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[25780:23460:1201/163909.609:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[25780:23460:1201/163914.665:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[25780:23460:1201/163919.697:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[25780:23460:1201/163924.760:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[25780:23460:1201/163929.792:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[25780:23460:1201/163934.850:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[25780:23460:1201/163939.858:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[25780:23460:1201/163944.892:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
