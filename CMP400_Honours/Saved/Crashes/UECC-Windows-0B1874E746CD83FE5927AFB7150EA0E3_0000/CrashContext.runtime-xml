@@ -1,0 +1,3578 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FGenericCrashContext>
+	<RuntimeProperties>
+		<CrashVersion>3</CrashVersion>
+		<ExecutionGuid>6E62A91E404292F088F614BCFF0A837C</ExecutionGuid>
+		<CrashGUID>UECC-Windows-0B1874E746CD83FE5927AFB7150EA0E3_0000</CrashGUID>
+		<IsEnsure>false</IsEnsure>
+		<IsStall>false</IsStall>
+		<IsAssert>true</IsAssert>
+		<CrashType>Assert</CrashType>
+		<ErrorMessage>Assertion failed: StackEditorData [File:D:\build\++UE5\Sync\Engine\Plugins\FX\Niagara\Source\NiagaraEditor\Private\ViewModels\Stack\NiagaraStackEntry.cpp] [Line: 254] 
+StackEditorData is nullptr the calling code needs to check for finalized or not
+</ErrorMessage>
+		<CrashReporterMessage />
+		<CrashReporterMessage>Attended</CrashReporterMessage>
+		<ProcessId>1388</ProcessId>
+		<SecondsSinceStart>1652</SecondsSinceStart>
+		<IsInternalBuild>false</IsInternalBuild>
+		<IsPerforceBuild>false</IsPerforceBuild>
+		<IsWithDebugInfo>true</IsWithDebugInfo>
+		<IsSourceDistribution>false</IsSourceDistribution>
+		<GameName>UE-CMP400_Honours</GameName>
+		<ExecutableName>UnrealEditor</ExecutableName>
+		<BuildConfiguration>Development</BuildConfiguration>
+		<GameSessionID />
+		<PlatformName>WindowsEditor</PlatformName>
+		<PlatformFullName>Win64 [Windows 11 (25H2) [10.0.26200.9974]  64b]</PlatformFullName>
+		<PlatformNameIni>Windows</PlatformNameIni>
+		<EngineMode>Editor</EngineMode>
+		<EngineModeEx>Dirty</EngineModeEx>
+		<DeploymentName />
+		<EngineVersion>5.6.1-44394996+++UE5+Release-5.6</EngineVersion>
+		<EngineCompatibleVersion>5.6.1-44394996+++UE5+Release-5.6</EngineCompatibleVersion>
+		<CommandLine>CommandLineRemoved</CommandLine>
+		<LanguageLCID>9</LanguageLCID>
+		<AppDefaultLocale>en-GB</AppDefaultLocale>
+		<BuildVersion>++UE5+Release-5.6-CL-44394996</BuildVersion>
+		<Symbols>**UE5*Release-5.6-CL-44394996-Win64-Development</Symbols>
+		<IsUERelease>true</IsUERelease>
+		<IsRequestingExit>false</IsRequestingExit>
+		<UserName />
+		<BaseDir>D:/CaitlinUni/Engine/UE_5.6/Engine/Binaries/Win64/</BaseDir>
+		<RootDir>D:/CaitlinUni/Engine/UE_5.6/</RootDir>
+		<MachineId>9D6F5B4048220575D2D7A98E5D1E704E</MachineId>
+		<LoginId>9d6f5b4048220575d2d7a98e5d1e704e</LoginId>
+		<EpicAccountId>7e73360ed34f46f0ac58c5c036dc5d9a</EpicAccountId>
+		<SourceContext />
+		<UserDescription />
+		<UserActivityHint>Layout=&quot;NiagaraSystemEditor_SystemOverview&quot; Label=&quot;System Overv</UserActivityHint>
+		<CrashDumpMode>0</CrashDumpMode>
+		<GameStateName />
+		<Misc.NumberOfCores>4</Misc.NumberOfCores>
+		<Misc.NumberOfCoresIncludingHyperthreads>8</Misc.NumberOfCoresIncludingHyperthreads>
+		<Misc.Is64bitOperatingSystem>1</Misc.Is64bitOperatingSystem>
+		<Misc.CPUVendor>GenuineIntel</Misc.CPUVendor>
+		<Misc.CPUBrand>Intel(R) Core(TM) i5-10300H CPU @ 2.50GHz</Misc.CPUBrand>
+		<Misc.PrimaryGPUBrand>Intel(R) UHD Graphics</Misc.PrimaryGPUBrand>
+		<Misc.OSVersionMajor>Windows 11 (25H2) [10.0.26200.9974]</Misc.OSVersionMajor>
+		<Misc.OSVersionMinor />
+		<Misc.AnticheatProvider />
+		<MemoryStats.TotalPhysical>8412778496</MemoryStats.TotalPhysical>
+		<MemoryStats.TotalVirtual>22237286400</MemoryStats.TotalVirtual>
+		<MemoryStats.PageSize>4096</MemoryStats.PageSize>
+		<MemoryStats.TotalPhysicalGB>8</MemoryStats.TotalPhysicalGB>
+		<MemoryStats.AvailablePhysical>1727913984</MemoryStats.AvailablePhysical>
+		<MemoryStats.AvailableVirtual>2548019200</MemoryStats.AvailableVirtual>
+		<MemoryStats.UsedPhysical>718721024</MemoryStats.UsedPhysical>
+		<MemoryStats.PeakUsedPhysical>2356379648</MemoryStats.PeakUsedPhysical>
+		<MemoryStats.UsedVirtual>8887468032</MemoryStats.UsedVirtual>
+		<MemoryStats.PeakUsedVirtual>10065965056</MemoryStats.PeakUsedVirtual>
+		<MemoryStats.bIsOOM>0</MemoryStats.bIsOOM>
+		<MemoryStats.OOMAllocationSize>0</MemoryStats.OOMAllocationSize>
+		<MemoryStats.OOMAllocationAlignment>0</MemoryStats.OOMAllocationAlignment>
+		<NumMinidumpFramesToIgnore>6</NumMinidumpFramesToIgnore>
+		<CallStack>UnrealEditor_Core
+UnrealEditor_NiagaraEditor
+UnrealEditor_NiagaraEditor
+UnrealEditor_NiagaraEditorWidgets
+UnrealEditor_SlateCore
+UnrealEditor_SlateCore
+UnrealEditor_SlateCore
+UnrealEditor_SlateCore
+UnrealEditor_SlateCore
+UnrealEditor_Slate
+UnrealEditor_SlateCore
+UnrealEditor_SlateCore
+UnrealEditor_SlateCore
+UnrealEditor_SlateCore
+UnrealEditor_SlateCore
+UnrealEditor_SlateCore
+UnrealEditor_SlateCore
+UnrealEditor_SlateCore
+UnrealEditor_SlateCore
+UnrealEditor_Slate
+UnrealEditor_SlateCore
+UnrealEditor_SlateCore
+UnrealEditor_SlateCore
+UnrealEditor_SlateCore
+UnrealEditor_SlateCore
+UnrealEditor_SlateCore
+UnrealEditor_SlateCore
+UnrealEditor_SlateCore
+UnrealEditor_SlateCore
+UnrealEditor_SlateCore
+UnrealEditor_SlateCore
+UnrealEditor_SlateCore
+UnrealEditor_SlateCore
+UnrealEditor_SlateCore
+UnrealEditor_SlateCore
+UnrealEditor_SlateCore
+UnrealEditor_Slate
+UnrealEditor_SlateCore
+UnrealEditor_SlateCore
+UnrealEditor_SlateCore
+UnrealEditor_SlateCore
+UnrealEditor_SlateCore
+UnrealEditor_SlateCore
+UnrealEditor_SlateCore
+UnrealEditor_SlateCore
+UnrealEditor_SlateCore
+UnrealEditor_Slate
+UnrealEditor_SlateCore
+UnrealEditor_SlateCore
+UnrealEditor_SlateCore
+UnrealEditor_SlateCore
+UnrealEditor_SlateCore
+UnrealEditor_SlateCore
+UnrealEditor_SlateCore
+UnrealEditor_SlateCore
+UnrealEditor_SlateCore
+UnrealEditor_SlateCore
+UnrealEditor_SlateCore
+UnrealEditor_SlateCore
+UnrealEditor_SlateCore
+UnrealEditor_SlateCore
+UnrealEditor_SlateCore
+UnrealEditor_SlateCore
+UnrealEditor_SlateCore
+UnrealEditor_SlateCore
+UnrealEditor_SlateCore
+UnrealEditor_SlateCore
+UnrealEditor_SlateCore
+UnrealEditor_SlateCore
+UnrealEditor_SlateCore
+UnrealEditor_Slate
+UnrealEditor_Slate
+UnrealEditor_Slate
+UnrealEditor_Slate
+UnrealEditor_Slate
+UnrealEditor
+UnrealEditor
+UnrealEditor
+UnrealEditor
+UnrealEditor
+UnrealEditor
+kernel32
+ntdll</CallStack>
+		<PCallStack>
+
+UnrealEditor-Core 0x00007ff824c80000 + 424028 
+UnrealEditor-NiagaraEditor 0x00007fffb57e0000 + afd31d 
+UnrealEditor-NiagaraEditor 0x00007fffb57e0000 + cfdbe3 
+UnrealEditor-NiagaraEditorWidgets 0x00007fffa8ec0000 + 3fd015 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f4007 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f5bd8 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f13ab 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f4d55 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f07c0 
+UnrealEditor-Slate 0x00007ff88fcd0000 + 3e090b 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f4d55 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f124f 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f4d55 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f5bd8 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f13ab 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f4d55 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f07c0 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f4d55 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f5bd8 
+UnrealEditor-Slate 0x00007ff88fcd0000 + 3e3b18 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f4d55 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f124f 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f4d55 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f5bd8 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f13ab 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f4d55 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f124f 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f4d55 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f07c0 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f4d55 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f5bd8 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f13ab 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f4d55 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f07c0 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f4d55 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f07c0 
+UnrealEditor-Slate 0x00007ff88fcd0000 + 3e090b 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f4d55 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f124f 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f4d55 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f5bd8 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f13ab 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f4d55 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f07c0 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f4d55 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f5bd8 
+UnrealEditor-Slate 0x00007ff88fcd0000 + 3e3b18 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f4d55 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f124f 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f4d55 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f5bd8 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f13ab 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f4d55 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f124f 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f4d55 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f07c0 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f4d55 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f5bd8 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f13ab 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f4d55 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f5bd8 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f13ab 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f4d55 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f124f 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f4d55 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f07c0 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f4d55 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f5ce2 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 6f43b 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f5faa 
+UnrealEditor-Slate 0x00007ff88fcd0000 + 3bb90 
+UnrealEditor-Slate 0x00007ff88fcd0000 + 5aad7 
+UnrealEditor-Slate 0x00007ff88fcd0000 + 3c198 
+UnrealEditor-Slate 0x00007ff88fcd0000 + 7a57d 
+UnrealEditor-Slate 0x00007ff88fcd0000 + 79ab0 
+UnrealEditor 0x00007ff728cf0000 + b41a 
+UnrealEditor 0x00007ff728cf0000 + 2e5ac 
+UnrealEditor 0x00007ff728cf0000 + 2e6ba 
+UnrealEditor 0x00007ff728cf0000 + 3209e 
+UnrealEditor 0x00007ff728cf0000 + 44e44 
+UnrealEditor 0x00007ff728cf0000 + 480fa 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</PCallStack>
+		<PCallStackHash>E08F8DDD6B9D80BF9B27368C6CB629F208547A1F</PCallStackHash>
+		<Threads>
+			<Thread>
+				<CallStack>KERNELBASE 0x00007ff912e30000 + c569a 
+UnrealEditor-Core 0x00007ff824c80000 + 719db2 
+UnrealEditor-Core 0x00007ff824c80000 + 71d3bb 
+UnrealEditor-Core 0x00007ff824c80000 + 50d902 
+UnrealEditor-Core 0x00007ff824c80000 + 422d27 
+UnrealEditor-Core 0x00007ff824c80000 + 4240ed 
+UnrealEditor-Core 0x00007ff824c80000 + 424028 
+UnrealEditor-NiagaraEditor 0x00007fffb57e0000 + afd31d 
+UnrealEditor-NiagaraEditor 0x00007fffb57e0000 + cfdbe3 
+UnrealEditor-NiagaraEditorWidgets 0x00007fffa8ec0000 + 3fd015 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f4007 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f5bd8 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f13ab 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f4d55 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f07c0 
+UnrealEditor-Slate 0x00007ff88fcd0000 + 3e090b 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f4d55 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f124f 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f4d55 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f5bd8 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f13ab 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f4d55 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f07c0 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f4d55 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f5bd8 
+UnrealEditor-Slate 0x00007ff88fcd0000 + 3e3b18 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f4d55 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f124f 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f4d55 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f5bd8 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f13ab 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f4d55 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f124f 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f4d55 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f07c0 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f4d55 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f5bd8 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f13ab 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f4d55 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f07c0 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f4d55 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f07c0 
+UnrealEditor-Slate 0x00007ff88fcd0000 + 3e090b 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f4d55 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f124f 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f4d55 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f5bd8 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f13ab 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f4d55 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f07c0 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f4d55 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f5bd8 
+UnrealEditor-Slate 0x00007ff88fcd0000 + 3e3b18 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f4d55 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f124f 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f4d55 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f5bd8 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f13ab 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f4d55 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f124f 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f4d55 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f07c0 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f4d55 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f5bd8 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f13ab 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f4d55 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f5bd8 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f13ab 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f4d55 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f124f 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f4d55 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f07c0 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f4d55 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f5ce2 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 6f43b 
+UnrealEditor-SlateCore 0x00007ff88f5c0000 + 2f5faa 
+UnrealEditor-Slate 0x00007ff88fcd0000 + 3bb90 
+UnrealEditor-Slate 0x00007ff88fcd0000 + 5aad7 
+UnrealEditor-Slate 0x00007ff88fcd0000 + 3c198 
+UnrealEditor-Slate 0x00007ff88fcd0000 + 7a57d 
+UnrealEditor-Slate 0x00007ff88fcd0000 + 79ab0 
+UnrealEditor 0x00007ff728cf0000 + b41a 
+UnrealEditor 0x00007ff728cf0000 + 2e5ac 
+UnrealEditor 0x00007ff728cf0000 + 2e6ba 
+UnrealEditor 0x00007ff728cf0000 + 3209e 
+UnrealEditor 0x00007ff728cf0000 + 44e44 
+UnrealEditor 0x00007ff728cf0000 + 480fa 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>true</IsCrashed>
+				<Registers />
+				<ThreadID>1712</ThreadID>
+				<ThreadName>GameThread</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166b04 
+KERNELBASE 0x00007ff912e30000 + bdb64 
+UnrealEditor-Core 0x00007ff824c80000 + 718995 
+UnrealEditor-Core 0x00007ff824c80000 + 71a6dd 
+UnrealEditor-Core 0x00007ff824c80000 + 70ca15 
+UnrealEditor-Core 0x00007ff824c80000 + 71c699 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>15364</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166a64 
+ntdll 0x00007ff915890000 + d3194 
+KERNELBASE 0x00007ff912e30000 + 8cca1 
+UnrealEditor-TraceLog 0x00007ff8fa020000 + 12fe5 
+UnrealEditor-TraceLog 0x00007ff8fa020000 + 1086 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>11356</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166464 
+KERNELBASE 0x00007ff912e30000 + 1427f 
+UnrealEditor-Core 0x00007ff824c80000 + 72256d 
+UnrealEditor-Core 0x00007ff824c80000 + 2f17db 
+UnrealEditor-Core 0x00007ff824c80000 + 7937cd 
+UnrealEditor-Core 0x00007ff824c80000 + 78c91f 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>8596</ThreadID>
+				<ThreadName>BackgroundThreadPool #0</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166464 
+KERNELBASE 0x00007ff912e30000 + 1427f 
+UnrealEditor-Core 0x00007ff824c80000 + 72256d 
+UnrealEditor-Core 0x00007ff824c80000 + 2f17db 
+UnrealEditor-Core 0x00007ff824c80000 + 7937cd 
+UnrealEditor-Core 0x00007ff824c80000 + 78c91f 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>12384</ThreadID>
+				<ThreadName>BackgroundThreadPool #1</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166464 
+KERNELBASE 0x00007ff912e30000 + 1427f 
+UnrealEditor-Core 0x00007ff824c80000 + 72256d 
+UnrealEditor-Core 0x00007ff824c80000 + ffd85 
+UnrealEditor-Core 0x00007ff824c80000 + e2ac7 
+UnrealEditor-Core 0x00007ff824c80000 + 113f09 
+UnrealEditor-Core 0x00007ff824c80000 + d5fe5 
+UnrealEditor-Core 0x00007ff824c80000 + 2f1a33 
+UnrealEditor-Core 0x00007ff824c80000 + 7937cd 
+UnrealEditor-Core 0x00007ff824c80000 + 78c91f 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>20024</ThreadID>
+				<ThreadName>Foreground Worker #0</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166464 
+KERNELBASE 0x00007ff912e30000 + 1427f 
+UnrealEditor-Core 0x00007ff824c80000 + 72256d 
+UnrealEditor-Core 0x00007ff824c80000 + ffd85 
+UnrealEditor-Core 0x00007ff824c80000 + e2ac7 
+UnrealEditor-Core 0x00007ff824c80000 + 113f09 
+UnrealEditor-Core 0x00007ff824c80000 + d5fe5 
+UnrealEditor-Core 0x00007ff824c80000 + 2f1a33 
+UnrealEditor-Core 0x00007ff824c80000 + 7937cd 
+UnrealEditor-Core 0x00007ff824c80000 + 78c91f 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>16004</ThreadID>
+				<ThreadName>Foreground Worker #1</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166464 
+KERNELBASE 0x00007ff912e30000 + 1427f 
+UnrealEditor-Core 0x00007ff824c80000 + 72256d 
+UnrealEditor-Core 0x00007ff824c80000 + ffd85 
+UnrealEditor-Core 0x00007ff824c80000 + e2ac7 
+UnrealEditor-Core 0x00007ff824c80000 + 113f09 
+UnrealEditor-Core 0x00007ff824c80000 + d5fe5 
+UnrealEditor-Core 0x00007ff824c80000 + 2f1a33 
+UnrealEditor-Core 0x00007ff824c80000 + 7937cd 
+UnrealEditor-Core 0x00007ff824c80000 + 78c91f 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>18276</ThreadID>
+				<ThreadName>Background Worker #0</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166464 
+KERNELBASE 0x00007ff912e30000 + 1427f 
+UnrealEditor-Core 0x00007ff824c80000 + 72256d 
+UnrealEditor-Core 0x00007ff824c80000 + ffd85 
+UnrealEditor-Core 0x00007ff824c80000 + e2ac7 
+UnrealEditor-Core 0x00007ff824c80000 + 113f09 
+UnrealEditor-Core 0x00007ff824c80000 + d5fe5 
+UnrealEditor-Core 0x00007ff824c80000 + 2f1a33 
+UnrealEditor-Core 0x00007ff824c80000 + 7937cd 
+UnrealEditor-Core 0x00007ff824c80000 + 78c91f 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>6884</ThreadID>
+				<ThreadName>Background Worker #1</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166464 
+KERNELBASE 0x00007ff912e30000 + 1427f 
+UnrealEditor-Core 0x00007ff824c80000 + 72256d 
+UnrealEditor-Core 0x00007ff824c80000 + ffd85 
+UnrealEditor-Core 0x00007ff824c80000 + e2ac7 
+UnrealEditor-Core 0x00007ff824c80000 + 113f09 
+UnrealEditor-Core 0x00007ff824c80000 + d5fe5 
+UnrealEditor-Core 0x00007ff824c80000 + 2f1a33 
+UnrealEditor-Core 0x00007ff824c80000 + 7937cd 
+UnrealEditor-Core 0x00007ff824c80000 + 78c91f 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>20160</ThreadID>
+				<ThreadName>Background Worker #2</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166464 
+KERNELBASE 0x00007ff912e30000 + 1427f 
+UnrealEditor-Core 0x00007ff824c80000 + 72256d 
+UnrealEditor-Core 0x00007ff824c80000 + ffd85 
+UnrealEditor-Core 0x00007ff824c80000 + e2ac7 
+UnrealEditor-Core 0x00007ff824c80000 + 113f09 
+UnrealEditor-Core 0x00007ff824c80000 + d5fe5 
+UnrealEditor-Core 0x00007ff824c80000 + 2f1a33 
+UnrealEditor-Core 0x00007ff824c80000 + 7937cd 
+UnrealEditor-Core 0x00007ff824c80000 + 78c91f 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>11944</ThreadID>
+				<ThreadName>Background Worker #3</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166a64 
+ntdll 0x00007ff915890000 + d3194 
+KERNELBASE 0x00007ff912e30000 + 8cca1 
+UnrealEditor-Core 0x00007ff824c80000 + 51dca2 
+UnrealEditor-Core 0x00007ff824c80000 + 7937cd 
+UnrealEditor-Core 0x00007ff824c80000 + 78c91f 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>18796</ThreadID>
+				<ThreadName>FAsyncWriter_CMP400_Honours_2</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166a64 
+ntdll 0x00007ff915890000 + d3194 
+KERNELBASE 0x00007ff912e30000 + 8cca1 
+UnrealEditor-Core 0x00007ff824c80000 + 71f44e 
+UnrealEditor-AssetRegistry 0x00007ff88d8b0000 + 93f43 
+UnrealEditor-Core 0x00007ff824c80000 + 7937cd 
+UnrealEditor-Core 0x00007ff824c80000 + 78c91f 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>8756</ThreadID>
+				<ThreadName>FAssetDataDiscovery</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166464 
+KERNELBASE 0x00007ff912e30000 + 1427f 
+UnrealEditor-Core 0x00007ff824c80000 + 72256d 
+UnrealEditor-Media 0x00007ff8cd7f0000 + 7511 
+UnrealEditor-Core 0x00007ff824c80000 + 7937cd 
+UnrealEditor-Core 0x00007ff824c80000 + 78c91f 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>20180</ThreadID>
+				<ThreadName>FMediaTicker</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 16a0b4 
+ntdll 0x00007ff915890000 + 24d0e 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>14792</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166a64 
+ntdll 0x00007ff915890000 + d3194 
+KERNELBASE 0x00007ff912e30000 + 8cca1 
+EOSSDK-Win64-Shipping 0x00007ff802b90000 + aac54b 
+EOSSDK-Win64-Shipping 0x00007ff802b90000 + a8e247 
+EOSSDK-Win64-Shipping 0x00007ff802b90000 + a8e10c 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>16500</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166f34 
+KERNELBASE 0x00007ff912e30000 + 1ab53 
+UnrealEditor-HTTP 0x00007ff88ec30000 + 25b884 
+UnrealEditor-HTTP 0x00007ff88ec30000 + 2592ed 
+UnrealEditor-HTTP 0x00007ff88ec30000 + af331 
+UnrealEditor-HTTP 0x00007ff88ec30000 + be5f8 
+UnrealEditor-HTTP 0x00007ff88ec30000 + ba68f 
+UnrealEditor-HTTP 0x00007ff88ec30000 + bb456 
+UnrealEditor-Core 0x00007ff824c80000 + 7937cd 
+UnrealEditor-Core 0x00007ff824c80000 + 78c91f 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>15816</ThreadID>
+				<ThreadName>HttpManagerThread</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166a64 
+ntdll 0x00007ff915890000 + d3194 
+KERNELBASE 0x00007ff912e30000 + 8cca1 
+UnrealEditor-WebSockets 0x00007ff804700000 + 8114c 
+UnrealEditor-Core 0x00007ff824c80000 + 7937cd 
+UnrealEditor-Core 0x00007ff824c80000 + 78c91f 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>14408</ThreadID>
+				<ThreadName>LibwebsocketsThread</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166464 
+KERNELBASE 0x00007ff912e30000 + 1427f 
+UnrealEditor-Core 0x00007ff824c80000 + 72256d 
+UnrealEditor-OnlineSubsystem 0x00007ff804a10000 + c8707 
+UnrealEditor-Core 0x00007ff824c80000 + 7937cd 
+UnrealEditor-Core 0x00007ff824c80000 + 78c91f 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>16612</ThreadID>
+				<ThreadName>OnlineAsyncTaskThreadNull DefaultInstance(1)</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 16a054 
+ntdll 0x00007ff915890000 + 88fd3 
+KERNELBASE 0x00007ff912e30000 + ddce8 
+UnrealEditor-Core 0x00007ff824c80000 + 43e5dc 
+UnrealEditor-Core 0x00007ff824c80000 + 112c20 
+UnrealEditor-Core 0x00007ff824c80000 + 1123fc 
+UnrealEditor-Core 0x00007ff824c80000 + 524da0 
+UnrealEditor-Core 0x00007ff824c80000 + 2f1a33 
+UnrealEditor-Core 0x00007ff824c80000 + 7937cd 
+UnrealEditor-Core 0x00007ff824c80000 + 78c91f 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>19640</ThreadID>
+				<ThreadName>OutputDeviceRedirector</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166464 
+KERNELBASE 0x00007ff912e30000 + 1427f 
+UnrealEditor-Core 0x00007ff824c80000 + 72256d 
+UnrealEditor-Core 0x00007ff824c80000 + 2f17db 
+UnrealEditor-Core 0x00007ff824c80000 + 7937cd 
+UnrealEditor-Core 0x00007ff824c80000 + 78c91f 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>20144</ThreadID>
+				<ThreadName>IOThreadPool #0</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166464 
+KERNELBASE 0x00007ff912e30000 + 1427f 
+UnrealEditor-Core 0x00007ff824c80000 + 72256d 
+UnrealEditor-Core 0x00007ff824c80000 + 2f17db 
+UnrealEditor-Core 0x00007ff824c80000 + 7937cd 
+UnrealEditor-Core 0x00007ff824c80000 + 78c91f 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>14380</ThreadID>
+				<ThreadName>IOThreadPool #1</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166464 
+KERNELBASE 0x00007ff912e30000 + 1427f 
+UnrealEditor-Core 0x00007ff824c80000 + 72256d 
+UnrealEditor-Core 0x00007ff824c80000 + 2f17db 
+UnrealEditor-Core 0x00007ff824c80000 + 7937cd 
+UnrealEditor-Core 0x00007ff824c80000 + 78c91f 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>12860</ThreadID>
+				<ThreadName>IOThreadPool #2</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166464 
+KERNELBASE 0x00007ff912e30000 + 1427f 
+UnrealEditor-Core 0x00007ff824c80000 + 72256d 
+UnrealEditor-Core 0x00007ff824c80000 + 2f17db 
+UnrealEditor-Core 0x00007ff824c80000 + 7937cd 
+UnrealEditor-Core 0x00007ff824c80000 + 78c91f 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>8240</ThreadID>
+				<ThreadName>IOThreadPool #3</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166504 
+KERNELBASE 0x00007ff912e30000 + 1b13c 
+NvMessageBus 0x00007ff8fb790000 + 6694a 
+NvMessageBus 0x00007ff8fb790000 + 63746 
+NvMessageBus 0x00007ff8fb790000 + 25156a 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>4200</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 16a054 
+ntdll 0x00007ff915890000 + 618ee 
+KERNELBASE 0x00007ff912e30000 + 1ae38 
+NvMessageBus 0x00007ff8fb790000 + 1ebed9 
+NvMessageBus 0x00007ff8fb790000 + 205d2 
+NvMessageBus 0x00007ff8fb790000 + 17fea 
+NvMessageBus 0x00007ff8fb790000 + 25156a 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>10756</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 16a054 
+ntdll 0x00007ff915890000 + 618ee 
+KERNELBASE 0x00007ff912e30000 + 1ae38 
+nvwgf2umx 0x00007ff87b910000 + ef41dd 
+nvwgf2umx 0x00007ff87b910000 + ef43d6 
+nvwgf2umx 0x00007ff87b910000 + 414463 
+nvwgf2umx 0x00007ff87b910000 + 419d6f 
+nvwgf2umx 0x00007ff87b910000 + ecd18a 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>7636</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166464 
+KERNELBASE 0x00007ff912e30000 + 1427f 
+nvwgf2umx 0x00007ff87b910000 + 95a161 
+nvwgf2umx 0x00007ff87b910000 + ecd18a 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>11068</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166f34 
+KERNELBASE 0x00007ff912e30000 + 1ab53 
+KERNELBASE 0x00007ff912e30000 + 1aa21 
+nvwgf2umx 0x00007ff87b910000 + 14c206 
+nvwgf2umx 0x00007ff87b910000 + ecd18a 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>12656</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166464 
+KERNELBASE 0x00007ff912e30000 + 1427f 
+nvwgf2umx 0x00007ff87b910000 + 9a539f 
+nvwgf2umx 0x00007ff87b910000 + ecd18a 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>16640</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166464 
+KERNELBASE 0x00007ff912e30000 + 1427f 
+nvwgf2umx 0x00007ff87b910000 + 7192e6 
+nvwgf2umx 0x00007ff87b910000 + 719299 
+nvwgf2umx 0x00007ff87b910000 + ecd18a 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>16140</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 16a054 
+ntdll 0x00007ff915890000 + 618ee 
+KERNELBASE 0x00007ff912e30000 + 1ae38 
+msvcp_win 0x00007ff912a30000 + 23d2d 
+msvcp_win 0x00007ff912a30000 + 1f4a9 
+D3D12Core 0x00007ff80fe10000 + 3698a 
+D3D12Core 0x00007ff80fe10000 + 9f564 
+ucrtbase 0x00007ff912ae0000 + 2cd30 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>5164</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 16a054 
+ntdll 0x00007ff915890000 + 618ee 
+KERNELBASE 0x00007ff912e30000 + 1ae38 
+msvcp_win 0x00007ff912a30000 + 23d2d 
+msvcp_win 0x00007ff912a30000 + 1f4a9 
+D3D12Core 0x00007ff80fe10000 + 3698a 
+D3D12Core 0x00007ff80fe10000 + 9f564 
+ucrtbase 0x00007ff912ae0000 + 2cd30 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>17184</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 16a054 
+ntdll 0x00007ff915890000 + 618ee 
+KERNELBASE 0x00007ff912e30000 + 1ae38 
+msvcp_win 0x00007ff912a30000 + 23d2d 
+msvcp_win 0x00007ff912a30000 + 1f4a9 
+D3D12Core 0x00007ff80fe10000 + 3698a 
+D3D12Core 0x00007ff80fe10000 + 9f564 
+ucrtbase 0x00007ff912ae0000 + 2cd30 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>19144</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 16a054 
+ntdll 0x00007ff915890000 + 618ee 
+KERNELBASE 0x00007ff912e30000 + 1ae38 
+msvcp_win 0x00007ff912a30000 + 23d2d 
+msvcp_win 0x00007ff912a30000 + 1f4a9 
+D3D12Core 0x00007ff80fe10000 + 3698a 
+D3D12Core 0x00007ff80fe10000 + 9f564 
+ucrtbase 0x00007ff912ae0000 + 2cd30 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>7492</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166f34 
+KERNELBASE 0x00007ff912e30000 + 1ab53 
+KERNELBASE 0x00007ff912e30000 + 1aa21 
+nvwgf2umx 0x00007ff87b910000 + 14c206 
+nvwgf2umx 0x00007ff87b910000 + ecd18a 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>10584</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166f34 
+KERNELBASE 0x00007ff912e30000 + 1ab53 
+KERNELBASE 0x00007ff912e30000 + 1aa21 
+nvwgf2umx 0x00007ff87b910000 + 14c206 
+nvwgf2umx 0x00007ff87b910000 + ecd18a 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>1716</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166f34 
+KERNELBASE 0x00007ff912e30000 + 1ab53 
+KERNELBASE 0x00007ff912e30000 + 1aa21 
+nvwgf2umx 0x00007ff87b910000 + 14c206 
+nvwgf2umx 0x00007ff87b910000 + ecd18a 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>13304</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166464 
+KERNELBASE 0x00007ff912e30000 + 1427f 
+UnrealEditor-D3D12RHI 0x00007ff801800000 + 13dbf5 
+UnrealEditor-Core 0x00007ff824c80000 + 7937cd 
+UnrealEditor-Core 0x00007ff824c80000 + 78c91f 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>16408</ThreadID>
+				<ThreadName>RHIInterruptThread</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166464 
+KERNELBASE 0x00007ff912e30000 + 1427f 
+UnrealEditor-D3D12RHI 0x00007ff801800000 + 13dbf5 
+UnrealEditor-Core 0x00007ff824c80000 + 7937cd 
+UnrealEditor-Core 0x00007ff824c80000 + 78c91f 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>1972</ThreadID>
+				<ThreadName>RHISubmissionThread</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166464 
+KERNELBASE 0x00007ff912e30000 + 1427f 
+UnrealEditor-Core 0x00007ff824c80000 + 72256d 
+UnrealEditor-Core 0x00007ff824c80000 + 2f17db 
+UnrealEditor-Core 0x00007ff824c80000 + 7937cd 
+UnrealEditor-Core 0x00007ff824c80000 + 78c91f 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>10368</ThreadID>
+				<ThreadName>DDC IO ThreadPool #0</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166464 
+KERNELBASE 0x00007ff912e30000 + 1427f 
+UnrealEditor-Core 0x00007ff824c80000 + 72256d 
+UnrealEditor-Core 0x00007ff824c80000 + 2f17db 
+UnrealEditor-Core 0x00007ff824c80000 + 7937cd 
+UnrealEditor-Core 0x00007ff824c80000 + 78c91f 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>3872</ThreadID>
+				<ThreadName>DDC IO ThreadPool #1</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166464 
+KERNELBASE 0x00007ff912e30000 + 1427f 
+UnrealEditor-Core 0x00007ff824c80000 + 72256d 
+UnrealEditor-Core 0x00007ff824c80000 + 2f17db 
+UnrealEditor-Core 0x00007ff824c80000 + 7937cd 
+UnrealEditor-Core 0x00007ff824c80000 + 78c91f 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>14036</ThreadID>
+				<ThreadName>DDC IO ThreadPool #2</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166464 
+KERNELBASE 0x00007ff912e30000 + 1427f 
+UnrealEditor-Core 0x00007ff824c80000 + 72256d 
+UnrealEditor-Core 0x00007ff824c80000 + 2f17db 
+UnrealEditor-Core 0x00007ff824c80000 + 7937cd 
+UnrealEditor-Core 0x00007ff824c80000 + 78c91f 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>2756</ThreadID>
+				<ThreadName>DDC IO ThreadPool #3</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166504 
+MSWSOCK 0x00007ff911c90000 + 193ce 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>8132</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166464 
+KERNELBASE 0x00007ff912e30000 + 1427f 
+UnrealEditor-Core 0x00007ff824c80000 + 72256d 
+UnrealEditor-DerivedDataCache 0x00007ff88f070000 + 150841 
+UnrealEditor-Core 0x00007ff824c80000 + 2f1a33 
+UnrealEditor-Core 0x00007ff824c80000 + 7937cd 
+UnrealEditor-Core 0x00007ff824c80000 + 78c91f 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>7956</ThreadID>
+				<ThreadName>FileSystemCacheStoreMaintainer</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166a64 
+ntdll 0x00007ff915890000 + d3194 
+KERNELBASE 0x00007ff912e30000 + 8cca1 
+UnrealEditor-Core 0x00007ff824c80000 + 71f44e 
+UnrealEditor-Engine 0x00007ff826a10000 + 2293382 
+UnrealEditor-Engine 0x00007ff826a10000 + 22d0da4 
+UnrealEditor-Core 0x00007ff824c80000 + 7937cd 
+UnrealEditor-Core 0x00007ff824c80000 + 78c91f 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>5988</ThreadID>
+				<ThreadName>ShaderCompilingThread</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166f34 
+KERNELBASE 0x00007ff912e30000 + 1ab53 
+UnrealEditor-DevHttp 0x00007ff88af70000 + 208464 
+UnrealEditor-DevHttp 0x00007ff88af70000 + 205ecd 
+UnrealEditor-DevHttp 0x00007ff88af70000 + 80418 
+UnrealEditor-Core 0x00007ff824c80000 + 2f1a33 
+UnrealEditor-Core 0x00007ff824c80000 + 7937cd 
+UnrealEditor-Core 0x00007ff824c80000 + 78c91f 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>5732</ThreadID>
+				<ThreadName>HttpConnectionPool</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166a64 
+ntdll 0x00007ff915890000 + d3194 
+KERNELBASE 0x00007ff912e30000 + 8cca1 
+UnrealEditor-Core 0x00007ff824c80000 + 71f44e 
+UnrealEditor-AssetRegistry 0x00007ff88d8b0000 + 941f5 
+UnrealEditor-Core 0x00007ff824c80000 + 7937cd 
+UnrealEditor-Core 0x00007ff824c80000 + 78c91f 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>19244</ThreadID>
+				<ThreadName>FAssetDataGatherer</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166464 
+KERNELBASE 0x00007ff912e30000 + 1427f 
+UnrealEditor-Core 0x00007ff824c80000 + 72256d 
+UnrealEditor-Core 0x00007ff824c80000 + 3fb91c 
+UnrealEditor-Core 0x00007ff824c80000 + 7937cd 
+UnrealEditor-Core 0x00007ff824c80000 + 78c91f 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>18188</ThreadID>
+				<ThreadName>IoDispatcher</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166464 
+KERNELBASE 0x00007ff912e30000 + 1427f 
+UnrealEditor-Core 0x00007ff824c80000 + 72256d 
+UnrealEditor-Messaging 0x00007ff8e63a0000 + 243bd 
+UnrealEditor-Core 0x00007ff824c80000 + 7937cd 
+UnrealEditor-Core 0x00007ff824c80000 + 78c91f 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>16220</ThreadID>
+				<ThreadName>FMessageBus.DefaultBus.Router</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166464 
+KERNELBASE 0x00007ff912e30000 + 1427f 
+UnrealEditor-Core 0x00007ff824c80000 + 72256d 
+UnrealEditor-Core 0x00007ff824c80000 + 102416 
+UnrealEditor-Core 0x00007ff824c80000 + 102ece 
+UnrealEditor-RenderCore 0x00007ff8942c0000 + 1f3aeb 
+UnrealEditor-Core 0x00007ff824c80000 + 7937cd 
+UnrealEditor-Core 0x00007ff824c80000 + 78c91f 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>15188</ThreadID>
+				<ThreadName>RHIThread</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166464 
+KERNELBASE 0x00007ff912e30000 + 1427f 
+UnrealEditor-Core 0x00007ff824c80000 + 72256d 
+UnrealEditor-Core 0x00007ff824c80000 + 102416 
+UnrealEditor-Core 0x00007ff824c80000 + 102ece 
+UnrealEditor-RenderCore 0x00007ff8942c0000 + 1f2b19 
+UnrealEditor-RenderCore 0x00007ff8942c0000 + 1f3c04 
+UnrealEditor-Core 0x00007ff824c80000 + 7937cd 
+UnrealEditor-Core 0x00007ff824c80000 + 78c91f 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>20384</ThreadID>
+				<ThreadName>RenderThread</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166a64 
+ntdll 0x00007ff915890000 + d3194 
+KERNELBASE 0x00007ff912e30000 + 8cca1 
+UnrealEditor-Core 0x00007ff824c80000 + 71f44e 
+UnrealEditor-RenderCore 0x00007ff8942c0000 + 1f3d38 
+UnrealEditor-Core 0x00007ff824c80000 + 7937cd 
+UnrealEditor-Core 0x00007ff824c80000 + 78c91f 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>4376</ThreadID>
+				<ThreadName>RTHeartBeat 0</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166464 
+KERNELBASE 0x00007ff912e30000 + 1427f 
+UnrealEditor-LiveCoding 0x00007ff8910d0000 + 2b0a6 
+UnrealEditor-LiveCoding 0x00007ff8910d0000 + 3efb 
+ucrtbase 0x00007ff912ae0000 + 2cd30 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>7820</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166464 
+KERNELBASE 0x00007ff912e30000 + 1427f 
+UnrealEditor-LiveCoding 0x00007ff8910d0000 + 2ecd1 
+UnrealEditor-LiveCoding 0x00007ff8910d0000 + 2cb31 
+UnrealEditor-LiveCoding 0x00007ff8910d0000 + 3f98 
+ucrtbase 0x00007ff912ae0000 + 2cd30 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>7376</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166a64 
+ntdll 0x00007ff915890000 + d3194 
+KERNELBASE 0x00007ff912e30000 + 8cca1 
+UnrealEditor-Core 0x00007ff824c80000 + 71f44e 
+UnrealEditor-TcpMessaging 0x000002545a190000 + 131be 
+UnrealEditor-Core 0x00007ff824c80000 + 7937cd 
+UnrealEditor-Core 0x00007ff824c80000 + 78c91f 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>5848</ThreadID>
+				<ThreadName>FTcpMessageTransport</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166464 
+KERNELBASE 0x00007ff912e30000 + 1427f 
+UnrealEditor-Core 0x00007ff824c80000 + 72256d 
+UnrealEditor-UdpMessaging 0x000002545a210000 + 69186 
+UnrealEditor-Core 0x00007ff824c80000 + 7937cd 
+UnrealEditor-Core 0x00007ff824c80000 + 78c91f 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>10672</ThreadID>
+				<ThreadName>FUdpMessageBeacon</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166464 
+KERNELBASE 0x00007ff912e30000 + 1427f 
+UnrealEditor-Core 0x00007ff824c80000 + 72256d 
+UnrealEditor-UdpMessaging 0x000002545a210000 + 69596 
+UnrealEditor-Core 0x00007ff824c80000 + 7937cd 
+UnrealEditor-Core 0x00007ff824c80000 + 78c91f 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>8068</ThreadID>
+				<ThreadName>FUdpMessageProcessor.Sender</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166464 
+MSWSOCK 0x00007ff911c90000 + 951a 
+MSWSOCK 0x00007ff911c90000 + 91f2 
+WS2_32 0x00007ff914e00000 + 210b1 
+UnrealEditor-Sockets 0x00007ff891e80000 + 1168f 
+UnrealEditor-Sockets 0x00007ff891e80000 + 1a44a 
+UnrealEditor-UdpMessaging 0x000002545a210000 + 76911 
+UnrealEditor-UdpMessaging 0x000002545a210000 + 694bc 
+UnrealEditor-Core 0x00007ff824c80000 + 7937cd 
+UnrealEditor-Core 0x00007ff824c80000 + 78c91f 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>13592</ThreadID>
+				<ThreadName>UdpMessageMulticastReceiver</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166464 
+MSWSOCK 0x00007ff911c90000 + 951a 
+MSWSOCK 0x00007ff911c90000 + 91f2 
+WS2_32 0x00007ff914e00000 + 210b1 
+UnrealEditor-Sockets 0x00007ff891e80000 + 1168f 
+UnrealEditor-Sockets 0x00007ff891e80000 + 1a44a 
+UnrealEditor-UdpMessaging 0x000002545a210000 + 76911 
+UnrealEditor-UdpMessaging 0x000002545a210000 + 694bc 
+UnrealEditor-Core 0x00007ff824c80000 + 7937cd 
+UnrealEditor-Core 0x00007ff824c80000 + 78c91f 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>15156</ThreadID>
+				<ThreadName>UdpMessageUnicastReceiver</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166a64 
+ntdll 0x00007ff915890000 + d3194 
+KERNELBASE 0x00007ff912e30000 + 8cca1 
+UnrealEditor-Core 0x00007ff824c80000 + 71f44e 
+UnrealEditor-ContentBrowserFileDataSource 0x00007fffd3600000 + 472e6 
+UnrealEditor-Core 0x00007ff824c80000 + 7937cd 
+UnrealEditor-Core 0x00007ff824c80000 + 78c91f 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>12200</ThreadID>
+				<ThreadName>FContentBrowserFileDataDiscovery</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166a64 
+ntdll 0x00007ff915890000 + d3194 
+KERNELBASE 0x00007ff912e30000 + 8cca1 
+EOSSDK-Win64-Shipping 0x00007ff802b90000 + abeece 
+EOSSDK-Win64-Shipping 0x00007ff802b90000 + a8e247 
+EOSSDK-Win64-Shipping 0x00007ff802b90000 + a8e10c 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>7384</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166464 
+KERNELBASE 0x00007ff912e30000 + 1427f 
+UnrealEditor-Core 0x00007ff824c80000 + 72256d 
+UnrealEditor-UdpMessaging 0x000002545a210000 + 692b4 
+UnrealEditor-Core 0x00007ff824c80000 + 7937cd 
+UnrealEditor-Core 0x00007ff824c80000 + 78c91f 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>14828</ThreadID>
+				<ThreadName>FUdpMessageProcessor</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166464 
+KERNELBASE 0x00007ff912e30000 + 1427f 
+UnrealEditor-Core 0x00007ff824c80000 + 72256d 
+UnrealEditor-AudioMixerCore 0x00007ff8cd140000 + 743b 
+UnrealEditor-Core 0x00007ff824c80000 + 7937cd 
+UnrealEditor-Core 0x00007ff824c80000 + 78c91f 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>18496</ThreadID>
+				<ThreadName>AudioMixerNullCallbackThread</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166f34 
+KERNELBASE 0x00007ff912e30000 + 1ab53 
+xaudio2_9 0x000002547d5d0000 + 83ed 
+xaudio2_9 0x000002547d5d0000 + 343e7 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>13100</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166464 
+KERNELBASE 0x00007ff912e30000 + 1427f 
+UnrealEditor-Core 0x00007ff824c80000 + 72256d 
+UnrealEditor-AudioMixerCore 0x00007ff8cd140000 + 7867 
+UnrealEditor-AudioMixerCore 0x00007ff8cd140000 + 772f 
+UnrealEditor-Core 0x00007ff824c80000 + 7937cd 
+UnrealEditor-Core 0x00007ff824c80000 + 78c91f 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>4300</ThreadID>
+				<ThreadName>AudioMixerRenderThread(1)</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 16a054 
+ntdll 0x00007ff915890000 + 88fd3 
+KERNELBASE 0x00007ff912e30000 + ddce8 
+UnrealEditor-Core 0x00007ff824c80000 + 43e692 
+UnrealEditor-Core 0x00007ff824c80000 + 112c20 
+UnrealEditor-Core 0x00007ff824c80000 + 11245b 
+UnrealEditor-AndroidDeviceDetection 0x000002548c110000 + 3489 
+UnrealEditor-Core 0x00007ff824c80000 + 7937cd 
+UnrealEditor-Core 0x00007ff824c80000 + 78c91f 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>11896</ThreadID>
+				<ThreadName>FAndroidDeviceDetectionRunnable</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166464 
+KERNELBASE 0x00007ff912e30000 + 1427f 
+UnrealEditor-Core 0x00007ff824c80000 + 72256d 
+UnrealEditor-Core 0x00007ff824c80000 + ec42a 
+UnrealEditor-Core 0x00007ff824c80000 + e28eb 
+UnrealEditor-Core 0x00007ff824c80000 + 109ed7 
+UnrealEditor-Core 0x00007ff824c80000 + d5fde 
+UnrealEditor-Core 0x00007ff824c80000 + 2f1a33 
+UnrealEditor-Core 0x00007ff824c80000 + 7937cd 
+UnrealEditor-Core 0x00007ff824c80000 + 78c91f 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>12156</ThreadID>
+				<ThreadName>Background Worker (Standby #0)</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166464 
+KERNELBASE 0x00007ff912e30000 + 1427f 
+UnrealEditor-Core 0x00007ff824c80000 + 72256d 
+UnrealEditor-Core 0x00007ff824c80000 + e3f84 
+UnrealEditor-Core 0x00007ff824c80000 + 109e44 
+UnrealEditor-Core 0x00007ff824c80000 + d5fde 
+UnrealEditor-Core 0x00007ff824c80000 + 2f1a33 
+UnrealEditor-Core 0x00007ff824c80000 + 7937cd 
+UnrealEditor-Core 0x00007ff824c80000 + 78c91f 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>15528</ThreadID>
+				<ThreadName>Background Worker (Standby #1)</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166464 
+KERNELBASE 0x00007ff912e30000 + 1427f 
+UnrealEditor-Core 0x00007ff824c80000 + 72256d 
+UnrealEditor-Core 0x00007ff824c80000 + ec42a 
+UnrealEditor-Core 0x00007ff824c80000 + e28eb 
+UnrealEditor-Core 0x00007ff824c80000 + 109ed7 
+UnrealEditor-Core 0x00007ff824c80000 + d5fde 
+UnrealEditor-Core 0x00007ff824c80000 + 2f1a33 
+UnrealEditor-Core 0x00007ff824c80000 + 7937cd 
+UnrealEditor-Core 0x00007ff824c80000 + 78c91f 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>14596</ThreadID>
+				<ThreadName>Foreground Worker (Standby #0)</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166464 
+KERNELBASE 0x00007ff912e30000 + 1427f 
+UnrealEditor-Core 0x00007ff824c80000 + 72256d 
+UnrealEditor-Core 0x00007ff824c80000 + e3f84 
+UnrealEditor-Core 0x00007ff824c80000 + 109e44 
+UnrealEditor-Core 0x00007ff824c80000 + d5fde 
+UnrealEditor-Core 0x00007ff824c80000 + 2f1a33 
+UnrealEditor-Core 0x00007ff824c80000 + 7937cd 
+UnrealEditor-Core 0x00007ff824c80000 + 78c91f 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>9664</ThreadID>
+				<ThreadName>Background Worker (Standby #2)</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166464 
+KERNELBASE 0x00007ff912e30000 + 1427f 
+UnrealEditor-Core 0x00007ff824c80000 + 72256d 
+UnrealEditor-Core 0x00007ff824c80000 + e3f84 
+UnrealEditor-Core 0x00007ff824c80000 + 109e44 
+UnrealEditor-Core 0x00007ff824c80000 + d5fde 
+UnrealEditor-Core 0x00007ff824c80000 + 2f1a33 
+UnrealEditor-Core 0x00007ff824c80000 + 7937cd 
+UnrealEditor-Core 0x00007ff824c80000 + 78c91f 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>8564</ThreadID>
+				<ThreadName>Background Worker (Standby #3)</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166f34 
+KERNELBASE 0x00007ff912e30000 + 1ab53 
+KERNELBASE 0x00007ff912e30000 + 1aa21 
+nvwgf2umx 0x00007ff87b910000 + 14c206 
+nvwgf2umx 0x00007ff87b910000 + ecd18a 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>10336</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166464 
+KERNELBASE 0x00007ff912e30000 + 1427f 
+nvwgf2umx 0x00007ff87b910000 + 7500e2 
+nvwgf2umx 0x00007ff87b910000 + ecd18a 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>1936</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166f34 
+KERNELBASE 0x00007ff912e30000 + 1ab53 
+CoreMessaging 0x000002545d520000 + 4caf8 
+CoreMessaging 0x000002545d520000 + 4c7d3 
+CoreMessaging 0x000002545d520000 + 4c42e 
+CoreMessaging 0x000002545d520000 + 4b47c 
+CoreMessaging 0x000002545d520000 + 4aa07 
+CoreMessaging 0x000002545d520000 + 1f734 
+CoreMessaging 0x000002545d520000 + 1f2cd 
+CoreMessaging 0x000002545d520000 + 1e8d8 
+CoreMessaging 0x000002545d520000 + 8b2d6 
+CoreMessaging 0x000002545d520000 + 83caf 
+CoreMessaging 0x000002545d520000 + 5d75b 
+inputhost 0x00000254b2540000 + 3bde9 
+inputhost 0x00000254b2540000 + 3bd29 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>14420</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166464 
+KERNELBASE 0x00007ff912e30000 + 1427f 
+UnrealEditor-Core 0x00007ff824c80000 + 72256d 
+UnrealEditor-Core 0x00007ff824c80000 + ec42a 
+UnrealEditor-Core 0x00007ff824c80000 + e28eb 
+UnrealEditor-Core 0x00007ff824c80000 + 109ed7 
+UnrealEditor-Core 0x00007ff824c80000 + d5fde 
+UnrealEditor-Core 0x00007ff824c80000 + 2f1a33 
+UnrealEditor-Core 0x00007ff824c80000 + 7937cd 
+UnrealEditor-Core 0x00007ff824c80000 + 78c91f 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>17596</ThreadID>
+				<ThreadName>Foreground Worker (Standby #1)</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166f34 
+KERNELBASE 0x00007ff912e30000 + 1ab53 
+KERNELBASE 0x00007ff912e30000 + 1aa21 
+nvwgf2umx 0x00007ff87b910000 + 14c206 
+nvwgf2umx 0x00007ff87b910000 + ecd18a 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>16800</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166464 
+KERNELBASE 0x00007ff912e30000 + 1427f 
+tbb12 0x00007ff8ec2b0000 + 14727 
+tbb12 0x00007ff8ec2b0000 + 1464b 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>12696</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166464 
+KERNELBASE 0x00007ff912e30000 + 1427f 
+tbb12 0x00007ff8ec2b0000 + 14727 
+tbb12 0x00007ff8ec2b0000 + 1464b 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>9484</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166464 
+KERNELBASE 0x00007ff912e30000 + 1427f 
+tbb12 0x00007ff8ec2b0000 + 14727 
+tbb12 0x00007ff8ec2b0000 + 1464b 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>4244</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166464 
+KERNELBASE 0x00007ff912e30000 + 1427f 
+tbb12 0x00007ff8ec2b0000 + 14727 
+tbb12 0x00007ff8ec2b0000 + 1464b 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>15540</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166464 
+KERNELBASE 0x00007ff912e30000 + 1427f 
+tbb12 0x00007ff8ec2b0000 + 14727 
+tbb12 0x00007ff8ec2b0000 + 1464b 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>5076</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166464 
+KERNELBASE 0x00007ff912e30000 + 1427f 
+tbb12 0x00007ff8ec2b0000 + 14727 
+tbb12 0x00007ff8ec2b0000 + 1464b 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>12872</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 166464 
+KERNELBASE 0x00007ff912e30000 + 1427f 
+tbb12 0x00007ff8ec2b0000 + 14727 
+tbb12 0x00007ff8ec2b0000 + 1464b 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>10596</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 16a0b4 
+ntdll 0x00007ff915890000 + 24d0e 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>20716</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ff915890000 + 16a0b4 
+ntdll 0x00007ff915890000 + 24d0e 
+KERNEL32 0x00007ff9153b0000 + 2dda7 
+ntdll 0x00007ff915890000 + c9c5c 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>8940</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+		</Threads>
+		<TimeOfCrash>639304379102110000</TimeOfCrash>
+		<bAllowToBeContacted>1</bAllowToBeContacted>
+		<CPUBrand>Intel(R) Core(TM) i5-10300H CPU @ 2.50GHz</CPUBrand>
+		<CrashReportClientVersion>1.0</CrashReportClientVersion>
+		<Modules>D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\ThirdParty\Python3\Win64\python3.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-LandscapeEditorUtilities.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-ScriptableEditorWidgets.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-WorkspaceMenuStructure.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-AutomationTest.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-RewindDebuggerInterface.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-CollisionAnalyzer.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-AutomationMessages.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-GameplayTasksEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-AutomationController.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-Overlay.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-OverlayEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-ClothingSystemRuntimeNv.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-MessagingRpc.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-PortalRpc.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-PortalServices.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-LauncherPlatform.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-WindowsMMDeviceEnumeration.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-FunctionalTesting.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-AIGraph.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-StringTableEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-ClothingSystemEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\AndroidFileServer\Binaries\Win64\UnrealEditor-AndroidFileServer.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\WebMMoviePlayer\Binaries\Win64\UnrealEditor-WebMMoviePlayer.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Animation\DeformerGraph\Binaries\Win64\UnrealEditor-OptimusDeveloper.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-BehaviorTreeEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-AnimationDataController.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-WorldBookmark.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-WorldPartitionEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-AITestSuite.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-MassEntity.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-MassEntityTestSuite.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\WindowsMoviePlayer\Binaries\Win64\UnrealEditor-WindowsMoviePlayer.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Media\WebMMedia\Binaries\Win64\UnrealEditor-WebMMedia.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\EnhancedInput\Binaries\Win64\UnrealEditor-EnhancedInput.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Editor\DataValidation\Binaries\Win64\UnrealEditor-DataValidation.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\EnhancedInput\Binaries\Win64\UnrealEditor-InputEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\EnhancedInput\Binaries\Win64\UnrealEditor-InputBlueprintNodes.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Animation\AnimationModifierLibrary\Binaries\Win64\UnrealEditor-AnimationModifierLibrary.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-StructUtilsEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\RigVM\Binaries\Win64\UnrealEditor-RigVM.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-VisualGraphUtils.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\RigVM\Binaries\Win64\UnrealEditor-RigVMDeveloper.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Animation\ControlRig\Binaries\Win64\UnrealEditor-ControlRig.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Animation\AnimationData\Binaries\Win64\UnrealEditor-AnimationData.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-AnimationEditorWidgets.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\RigVM\Binaries\Win64\UnrealEditor-RigVMEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Animation\ControlRig\Binaries\Win64\UnrealEditor-ControlRigDeveloper.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Animation\DeformerGraph\Binaries\Win64\UnrealEditor-OptimusCore.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Animation\RigLogic\Binaries\Win64\UnrealEditor-RigLogicLib.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Animation\RigLogic\Binaries\Win64\UnrealEditor-RigLogicLibTest.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Animation\RigLogic\Binaries\Win64\UnrealEditor-RigLogicModule.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Animation\RigLogic\Binaries\Win64\UnrealEditor-RigLogicDeveloper.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\FullBodyIK\Binaries\Win64\UnrealEditor-PBIK.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Animation\IKRig\Binaries\Win64\UnrealEditor-IKRig.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Animation\IKRig\Binaries\Win64\UnrealEditor-IKRigDeveloper.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Media\ImgMedia\Binaries\Win64\UnrealEditor-ImgMediaEngine.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-Serialization.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Messaging\TcpMessaging\Binaries\Win64\UnrealEditor-TcpMessaging.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\MovieScene\ActorSequence\Binaries\Win64\UnrealEditor-ActorSequence.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Messaging\UdpMessaging\Binaries\Win64\UnrealEditor-UdpMessaging.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Interchange\Runtime\Binaries\Win64\UnrealEditor-GLTFCore.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Interchange\Runtime\Binaries\Win64\UnrealEditor-InterchangeCommonParser.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Interchange\Runtime\Binaries\Win64\UnrealEditor-InterchangeMessages.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Interchange\Runtime\Binaries\Win64\UnrealEditor-InterchangeFbxParser.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Interchange\Runtime\Binaries\Win64\UnrealEditor-InterchangeDispatcher.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\AudioSynesthesia\Binaries\Win64\UnrealEditor-AudioSynesthesiaCore.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-AudioAnalyzer.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\AudioSynesthesia\Binaries\Win64\UnrealEditor-AudioSynesthesia.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\CableComponent\Binaries\Win64\UnrealEditor-CableComponent.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\CustomMeshComponent\Binaries\Win64\UnrealEditor-CustomMeshComponent.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\LocationServicesBPLibrary\Binaries\Win64\UnrealEditor-LocationServicesBPLibrary.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-MathCore.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\Metasound\Binaries\Win64\UnrealEditor-MetasoundGenerator.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\MsQuic\Binaries\Win64\UnrealEditor-MsQuicRuntime.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Enterprise\VariantManager\Binaries\Win64\UnrealEditor-VariantManager.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Interchange\Runtime\Binaries\Win64\UnrealEditor-InterchangeImport.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Interchange\Runtime\Binaries\Win64\UnrealEditor-InterchangePipelines.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\Metasound\Binaries\Win64\UnrealEditor-MetasoundGraphCore.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\Metasound\Binaries\Win64\UnrealEditor-MetasoundFrontend.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\WaveTable\Binaries\Win64\UnrealEditor-WaveTable.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\Metasound\Binaries\Win64\UnrealEditor-MetasoundEngineTest.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\AudioWidgets\Binaries\Win64\UnrealEditor-AudioWidgets.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\PropertyBindingUtils\Binaries\Win64\UnrealEditor-PropertyBindingUtils.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\PropertyBindingUtils\Binaries\Win64\UnrealEditor-PropertyBindingUtilsTestSuite.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\SoundFields\Binaries\Win64\UnrealEditor-SoundFields.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-RewindDebuggerRuntimeInterface.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Editor\ContentBrowser\ContentBrowserAssetDataSource\Binaries\Win64\UnrealEditor-ContentBrowserAssetDataSource.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-TreeMap.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-TraceInsightsCore.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Editor\AssetManagerEditor\Binaries\Win64\UnrealEditor-AssetManagerEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Editor\FacialAnimation\Binaries\Win64\UnrealEditor-FacialAnimation.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Editor\FacialAnimation\Binaries\Win64\UnrealEditor-FacialAnimationEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Editor\GameplayTagsEditor\Binaries\Win64\UnrealEditor-GameplayTagsEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\ChaosCloth\Binaries\Win64\UnrealEditor-ChaosClothEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-ChaosVDData.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-OutputLog.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\GeometryProcessing\Binaries\Win64\UnrealEditor-GeometryAlgorithms.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\GeometryProcessing\Binaries\Win64\UnrealEditor-DynamicMesh.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\EditorDataStorageFeatures\Binaries\Win64\UnrealEditor-TedsAlerts.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\EditorDataStorageFeatures\Binaries\Win64\UnrealEditor-TedsTableViewer.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\EditorDataStorageFeatures\Binaries\Win64\UnrealEditor-TedsOutliner.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\ChaosVD\Binaries\Win64\UnrealEditor-ChaosVD.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\ChaosVD\Binaries\Win64\UnrealEditor-ChaosVDBlueprint.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\ChaosVD\Binaries\Win64\UnrealEditor-ChaosVDBuiltInExtensions.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\ChaosInsights\Binaries\Win64\UnrealEditor-ChaosInsightsAnalysis.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-TraceInsights.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\ChaosInsights\Binaries\Win64\UnrealEditor-ChaosInsightsUI.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\IoStoreInsights\Binaries\Win64\UnrealEditor-IoStoreInsights.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\MassInsights\Binaries\Win64\UnrealEditor-MassInsightsAnalysis.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\MassInsights\Binaries\Win64\UnrealEditor-MassInsightsUI.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\TraceUtilities\Binaries\Win64\UnrealEditor-TraceUtilities.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\WorldMetrics\Binaries\Win64\UnrealEditor-CsvMetrics.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\MeshPainting\Binaries\Win64\UnrealEditor-MeshPaintingToolset.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-MeshConversionEngineTypes.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\MeshPainting\Binaries\Win64\UnrealEditor-MeshPaintEditorMode.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\RenderGraphInsights\Binaries\Win64\UnrealEditor-RenderGraphInsights.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-AutomationDriver.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-TraceInsightsFrontend.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-TraceTools.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\TraceUtilities\Binaries\Win64\UnrealEditor-EditorTraceUtilities.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\WorldMetrics\Binaries\Win64\UnrealEditor-WorldMetricsCore.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\WorldMetrics\Binaries\Win64\UnrealEditor-WorldMetricsTest.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Animation\BlendSpaceMotionAnalysis\Binaries\Win64\UnrealEditor-BlendSpaceMotionAnalysis.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Animation\ControlRigSpline\Binaries\Win64\UnrealEditor-ControlRigSpline.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Animation\GameplayInsights\Binaries\Win64\UnrealEditor-GameplayInsightsEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Animation\GameplayInsights\Binaries\Win64\UnrealEditor-GameplayInsights.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-AnimationBlueprintEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Animation\GameplayInsights\Binaries\Win64\UnrealEditor-RewindDebuggerRuntime.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Animation\GameplayInsights\Binaries\Win64\UnrealEditor-RewindDebuggerVLogRuntime.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Animation\ACLPlugin\Binaries\Win64\UnrealEditor-ACLPluginEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Animation\RigLogic\Binaries\Win64\UnrealEditor-RigLogicEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Animation\TweeningUtils\Binaries\Win64\UnrealEditor-TweeningUtils.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Animation\TweeningUtils\Binaries\Win64\UnrealEditor-TweeningUtilsEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Enterprise\DatasmithContent\Binaries\Win64\UnrealEditor-DatasmithContentEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Enterprise\VariantManagerContent\Binaries\Win64\UnrealEditor-VariantManagerContentEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Importers\AlembicImporter\Binaries\Win64\UnrealEditor-AlembicLibrary.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Importers\AlembicImporter\Binaries\Win64\UnrealEditor-AlembicImporter.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\GeometryCache\Binaries\Win64\UnrealEditor-GeometryCacheEd.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-GeometryFramework.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\PlanarCutPlugin\Binaries\Win64\UnrealEditor-PlanarCut.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\MeshModelingToolset\Binaries\Win64\UnrealEditor-ModelingComponents.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\MeshModelingToolset\Binaries\Win64\UnrealEditor-ModelingOperators.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\MeshModelingToolset\Binaries\Win64\UnrealEditor-MeshModelingTools.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\MeshModelingToolset\Binaries\Win64\UnrealEditor-ModelingOperatorsEditorOnly.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\MeshModelingToolset\Binaries\Win64\UnrealEditor-SkeletalMeshModifiers.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\MeshModelingToolset\Binaries\Win64\UnrealEditor-MeshModelingToolsEditorOnly.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\MeshModelingToolset\Binaries\Win64\UnrealEditor-ModelingComponentsEditorOnly.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\MeshModelingToolsetExp\Binaries\Win64\UnrealEditor-MeshModelingToolsExp.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\MeshModelingToolsetExp\Binaries\Win64\UnrealEditor-MeshModelingToolsEditorOnlyExp.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-SkeletalMeshEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-StaticMeshEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Editor\EditorScriptingUtilities\Binaries\Win64\UnrealEditor-EditorScriptingUtilities.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\GeometryFlow\Binaries\Win64\UnrealEditor-GeometryFlowCore.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\GeometryFlow\Binaries\Win64\UnrealEditor-GeometryFlowMeshProcessing.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\GeometryFlow\Binaries\Win64\UnrealEditor-GeometryFlowMeshProcessingEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Editor\MeshLODToolset\Binaries\Win64\UnrealEditor-MeshLODToolset.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\MeshModelingToolsetExp\Binaries\Win64\UnrealEditor-ModelingUI.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\MeshModelingToolsetExp\Binaries\Win64\UnrealEditor-ModelingEditorUI.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\ToolPresets\Binaries\Win64\UnrealEditor-ToolPresetAsset.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\ToolPresets\Binaries\Win64\UnrealEditor-ToolPresetEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Editor\StylusInput\Binaries\Win64\UnrealEditor-StylusInput.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Editor\ModelingToolsEditorMode\Binaries\Win64\UnrealEditor-ModelingToolsEditorMode.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Animation\SkeletalMeshModelingTools\Binaries\Win64\UnrealEditor-SkeletalMeshModelingTools.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Media\ImgMedia\Binaries\Win64\UnrealEditor-ImgMediaFactory.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Media\ImgMedia\Binaries\Win64\UnrealEditor-ImgMedia.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Media\MediaCompositing\Binaries\Win64\UnrealEditor-MediaCompositing.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Media\MediaPlate\Binaries\Win64\UnrealEditor-MediaPlate.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Media\MediaCompositing\Binaries\Win64\UnrealEditor-MediaCompositingEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\MovieScene\SequencerScripting\Binaries\Win64\UnrealEditor-SequencerScriptingEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Interchange\Editor\Binaries\Win64\UnrealEditor-InterchangeEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Interchange\Editor\Binaries\Win64\UnrealEditor-InterchangeEditorUtilities.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Interchange\Runtime\Binaries\Win64\UnrealEditor-InterchangeExport.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Media\ImgMedia\Binaries\Win64\UnrealEditor-OpenExrWrapper.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Media\MediaPlayerEditor\Binaries\Win64\UnrealEditor-MediaPlayerEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Media\MediaPlate\Binaries\Win64\UnrealEditor-MediaPlateEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\MovieScene\SequencerScripting\Binaries\Win64\UnrealEditor-SequencerScripting.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Interchange\Editor\Binaries\Win64\UnrealEditor-InterchangeEditorPipelines.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\VirtualProduction\CameraCalibrationCore\Binaries\Win64\UnrealEditor-CameraCalibrationCoreEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\ActorLayerUtilities\Binaries\Win64\UnrealEditor-ActorLayerUtilities.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-Layers.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\ActorLayerUtilities\Binaries\Win64\UnrealEditor-ActorLayerUtilitiesEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\AndroidPermission\Binaries\Win64\UnrealEditor-AndroidPermission.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\AppleImageUtils\Binaries\Win64\UnrealEditor-AppleImageUtils.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\AppleImageUtils\Binaries\Win64\UnrealEditor-AppleImageUtilsBlueprintSupport.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\AssetTags\Binaries\Win64\UnrealEditor-AssetTags.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\ArchVisCharacter\Binaries\Win64\UnrealEditor-ArchVisCharacter.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-AudioCaptureCore.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\AudioCapture\Binaries\Win64\UnrealEditor-AudioCapture.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-AudioPlatformSupportWasapi.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-AudioCaptureWasapi.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\AudioWidgets\Binaries\Win64\UnrealEditor-AudioWidgetsEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\ComputeFramework\Binaries\Win64\UnrealEditor-ComputeFrameworkEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\GeometryCache\Binaries\Win64\UnrealEditor-GeometryCacheTracks.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\GeometryCache\Binaries\Win64\UnrealEditor-GeometryCacheSequencer.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\GeometryCache\Binaries\Win64\UnrealEditor-GeometryCacheStreamer.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\VirtualProduction\Takes\Binaries\Win64\UnrealEditor-TakeSequencer.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\GooglePAD\Binaries\Win64\UnrealEditor-GooglePAD.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\GeometryProcessing\Binaries\Win64\UnrealEditor-MeshFileUtils.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\InputDebugging\Binaries\Win64\UnrealEditor-InputDebugging.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\InputDebugging\Binaries\Win64\UnrealEditor-InputDebuggingEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\HairStrands\Binaries\Win64\UnrealEditor-HairStrandsSolver.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\HairStrands\Binaries\Win64\UnrealEditor-HairStrandsDeformer.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\HairStrands\Binaries\Win64\UnrealEditor-HairStrandsRuntime.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\HairStrands\Binaries\Win64\UnrealEditor-HairCardGeneratorFramework.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\CharacterFXEditor\BaseCharacterFXEditor\Binaries\Win64\UnrealEditor-BaseCharacterFXEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\Dataflow\Binaries\Win64\UnrealEditor-DataflowAssetTools.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\Dataflow\Binaries\Win64\UnrealEditor-DataflowEnginePlugin.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\Dataflow\Binaries\Win64\UnrealEditor-DataflowNodes.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\Dataflow\Binaries\Win64\UnrealEditor-DataflowEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\HairStrands\Binaries\Win64\UnrealEditor-HairStrandsEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\HairStrands\Binaries\Win64\UnrealEditor-HairStrandsDataflow.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-VirtualFileCache.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-BuildPatchServices.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\MobilePatchingUtils\Binaries\Win64\UnrealEditor-MobilePatchingUtils.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\ProceduralMeshComponent\Binaries\Win64\UnrealEditor-ProceduralMeshComponentEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\Synthesis\Binaries\Win64\UnrealEditor-SynthesisEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\AdvancedRenamer\Binaries\Win64\UnrealEditor-AdvancedRenamer.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\AutomationUtils\Binaries\Win64\UnrealEditor-AutomationUtils.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\AutomationUtils\Binaries\Win64\UnrealEditor-AutomationUtilsEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\BackChannel\Binaries\Win64\UnrealEditor-BackChannel.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\ChaosNiagara\Binaries\Win64\UnrealEditor-ChaosNiagara.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\Fracture\Binaries\Win64\UnrealEditor-FractureEngine.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\ChaosEditor\Binaries\Win64\UnrealEditor-FractureEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\ChaosUserDataPT\Binaries\Win64\UnrealEditor-ChaosUserDataPT.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-AudioMixerXAudio2.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\ThirdParty\Windows\XAudio2_9\x64\xaudio2_9redist.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\AndroidDeviceProfileSelector\Binaries\Win64\UnrealEditor-AndroidDeviceProfileSelector.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-StreamingPauseRendering.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-EditorSettingsViewer.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-SourceControlWindowExtender.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-HierarchicalLODOutliner.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-AnimationSettings.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-GameplayDebuggerEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-RenderResourceViewer.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-UniversalObjectLocatorEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-StructUtilsTestSuite.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-SVGDistanceField.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\Android\UnrealEditor-AndroidRuntimeSettings.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\IOS\UnrealEditor-IOSRuntimeSettings.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-MacPlatformEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-WindowsPlatformEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\Android\UnrealEditor-AndroidPlatformEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\Android\UnrealEditor-AndroidDeviceDetection.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\IOS\UnrealEditor-IOSPlatformEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-LogVisualizer.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-ClothPainter.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-ViewportSnapping.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-PlacementMode.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-SessionMessages.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-SessionServices.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Animation\GameplayInsights\Binaries\Win64\UnrealEditor-RewindDebuggerVLog.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Media\AndroidMedia\Binaries\Win64\UnrealEditor-AndroidMediaEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Media\AndroidMedia\Binaries\Win64\UnrealEditor-AndroidMediaFactory.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Media\AvfMedia\Binaries\Win64\UnrealEditor-AvfMediaEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\CharacterAI\Binaries\Win64\UnrealEditor-CharacterAI.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Media\AvfMedia\Binaries\Win64\UnrealEditor-AvfMediaFactory.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Animation\GameplayInsights\Binaries\Win64\UnrealEditor-RewindDebugger.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Media\ImgMedia\Binaries\Win64\UnrealEditor-ImgMediaEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Media\WebMMedia\Binaries\Win64\UnrealEditor-WebMMediaEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Media\WebMMedia\Binaries\Win64\UnrealEditor-WebMMediaFactory.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Media\WmfMedia\Binaries\Win64\UnrealEditor-WmfMediaEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\MovieScene\ActorSequence\Binaries\Win64\UnrealEditor-ActorSequenceEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\MovieScene\TemplateSequence\Binaries\Win64\UnrealEditor-TemplateSequenceEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\AndroidFileServer\Binaries\Win64\UnrealEditor-AndroidFileServerEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\AudioCapture\Binaries\Win64\UnrealEditor-AudioCaptureEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\GooglePAD\Binaries\Win64\UnrealEditor-GooglePADEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\WaveTable\Binaries\Win64\UnrealEditor-WaveTableEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\ResonanceAudio\Binaries\Win64\UnrealEditor-ResonanceAudioEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\2D\Paper2D\Binaries\Win64\UnrealEditor-SmartSnapping.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Animation\DeformerGraph\Binaries\Win64\UnrealEditor-OptimusEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Animation\IKRig\Binaries\Win64\UnrealEditor-IKRigEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Cameras\CameraShakePreviewer\Binaries\Win64\UnrealEditor-CameraShakePreviewer.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Cameras\GameplayCameras\Binaries\Win64\UnrealEditor-GameplayCamerasEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Editor\GeometryMode\Binaries\Win64\UnrealEditor-GeometryMode.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Editor\GeometryMode\Binaries\Win64\UnrealEditor-BspMode.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Editor\GeometryMode\Binaries\Win64\UnrealEditor-TextureAlignMode.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-VirtualTexturingEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-LandscapeEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-AutomationWorker.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-SequenceRecorderSections.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor.exe
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-VulkanShaderFormat.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-ShaderFormatOpenGL.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-ShaderFormatD3D.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-ShaderFormatVectorVM.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-ShaderCompilerCommon.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-FileUtilities.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-ShaderPreprocessor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-AudioFormatRad.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-AudioFormatBink.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-AudioFormatADPCM.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-AudioFormatOgg.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-AudioFormatOpus.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-WindowsTargetPlatformControls.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-WindowsTargetPlatformSettings.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\ThirdParty\NVIDIA\NVaftermath\Win64\GFSDK_Aftermath_Lib.x64.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-D3D12RHI.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-WindowsTargetPlatform.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-RHICore.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\Compositing\CompositeCore\Binaries\Win64\UnrealEditor-CompositeCore.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\EOSSDK-Win64-Shipping.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Online\EOSShared\Binaries\Win64\UnrealEditor-EOSShared.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\VirtualProduction\CameraCalibrationCore\Binaries\Win64\UnrealEditor-CameraCalibrationCore.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\ProceduralMeshComponent\Binaries\Win64\UnrealEditor-ProceduralMeshComponent.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Online\OnlineSubsystemUtils\Binaries\Win64\UnrealEditor-OnlineBlueprintSupport.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Online\OnlineSubsystemNull\Binaries\Win64\UnrealEditor-OnlineSubsystemNull.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Online\OnlineSubsystemUtils\Binaries\Win64\UnrealEditor-OnlineSubsystemUtils.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-Voice.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-XMPP.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-WebSockets.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Online\OnlineSubsystem\Binaries\Win64\UnrealEditor-OnlineSubsystem.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\IOS\UnrealEditor-TVOSTargetPlatformControls.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\IOS\UnrealEditor-TVOSTargetPlatformSettings.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\IOS\UnrealEditor-TVOSTargetPlatform.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-MacTargetPlatformControls.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-MacTargetPlatformSettings.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-CookedEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-MacTargetPlatform.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\Linux\UnrealEditor-LinuxTargetPlatformControls.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\Linux\UnrealEditor-LinuxTargetPlatformSettings.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\Linux\UnrealEditor-LinuxTargetPlatform.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\IOS\UnrealEditor-IOSTargetPlatformControls.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\IOS\UnrealEditor-IOSTargetPlatformSettings.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\IOS\UnrealEditor-IOSTargetPlatform.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\Android\UnrealEditor-AndroidTargetPlatformControls.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\Android\UnrealEditor-AndroidTargetPlatformSettings.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\Android\UnrealEditor-AndroidTargetPlatform.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Developer\TextureFormatOodle\Binaries\Win64\UnrealEditor-TextureFormatOodle.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-TextureFormatUncompressed.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-TextureFormatETC2.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-MRMesh.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-TextureFormatIntelISPCTexComp.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-WindowsPlatformFeatures.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-GameplayMediaEncoder.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-AVEncoder.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-Settings.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-MeshConversion.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Online\OnlineServices\Binaries\Win64\UnrealEditor-OnlineServicesCommonEngineUtils.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Online\OnlineServices\Binaries\Win64\UnrealEditor-OnlineServicesCommon.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Online\OnlineServices\Binaries\Win64\UnrealEditor-OnlineServicesInterface.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Online\OnlineBase\Binaries\Win64\UnrealEditor-OnlineBase.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Developer\RenderDocPlugin\Binaries\Win64\UnrealEditor-RenderDocPlugin.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Developer\PixWinPlugin\Binaries\Win64\UnrealEditor-PixWinPlugin.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Media\WmfMedia\Binaries\Win64\UnrealEditor-WmfMedia.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Media\WmfMedia\Binaries\Win64\UnrealEditor-WmfMediaFactory.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Media\ImgMedia\Binaries\Win64\UnrealEditor-ExrReaderGpu.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Interchange\Assets\Binaries\Win64\UnrealEditor-InterchangeAssets.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\RuntimeTelemetry\Binaries\Win64\UnrealEditor-RuntimeTelemetry.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\NFORDenoise\Binaries\Win64\UnrealEditor-NFORDenoise.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\EditorTelemetry\Binaries\Win64\UnrealEditor-EditorTelemetry.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\EditorPerformance\Binaries\Win64\UnrealEditor-StallLogSubsystem.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\EditorPerformance\Binaries\Win64\UnrealEditor-EditorPerformance.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\HairStrands\Binaries\Win64\UnrealEditor-HairStrandsCore.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\ChunkDownloader\Binaries\Win64\UnrealEditor-ChunkDownloader.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Enterprise\GLTFExporter\Binaries\Win64\UnrealEditor-GLTFExporter.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Interchange\Runtime\Binaries\Win64\UnrealEditor-InterchangeFactoryNodes.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Interchange\Runtime\Binaries\Win64\UnrealEditor-InterchangeNodes.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\GeometryCache\Binaries\Win64\UnrealEditor-GeometryCache.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\FX\Niagara\Binaries\Win64\UnrealEditor-Niagara.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\FX\Niagara\Binaries\Win64\UnrealEditor-NiagaraShader.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\ChaosCloth\Binaries\Win64\UnrealEditor-ChaosCloth.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Developer\PerforceSourceControl\Binaries\Win64\UnrealEditor-PerforceSourceControl.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-VectorVM.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Enterprise\DatasmithContent\Binaries\Win64\UnrealEditor-DatasmithContent.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Developer\PlasticSourceControl\Binaries\Win64\UnrealEditor-PlasticSourceControl.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\ThirdParty\Python3\Win64\python311.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\PlatformCrypto\Binaries\Win64\UnrealEditor-PlatformCryptoContext.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealBuildAccelerator\x64\UbaHost.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-UbaCoordinatorHorde.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\ThirdParty\Vorbis\Win64\VS2015\libvorbis_64.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\ThirdParty\DbgHelp\dbghelp.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-DataflowCore.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-FieldSystemEngine.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-DataflowEngine.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-ChaosSolverEngine.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-SequencerCore.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-AIModule.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-MovieSceneCapture.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-SerializedRecorderInterface.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-AudioSettingsEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-ComponentVisualizers.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-AdvancedWidgets.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-InternationalizationSettings.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-ConfigEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-DesktopWidgets.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-MovieSceneTools.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-StorageServerWidgets.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-Blutility.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-SlateReflector.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-DerivedDataWidgets.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-ContentBrowser.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-GeometryCollectionEngine.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-MeshBuilderCommon.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-Navmesh.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-Sequencer.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-MeshUtilitiesEngine.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-Constraints.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-AnimationBlueprintLibrary.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-ContentBrowserData.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-AnimationCore.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-PIEPreviewDeviceSpecification.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-DetailCustomizations.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-HeadMountedDisplay.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-HardwareTargeting.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-ClassViewer.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-WidgetCarousel.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-SourceControlWindows.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-UnsavedAssetsTracker.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-DerivedDataEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-SceneDepthPickerMode.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-ZenEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-EditorConfig.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-CQTest.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-ActorPickerMode.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-AnimGraphRuntime.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-EditorStyle.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-SceneOutliner.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-MediaAssets.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-SequencerWidgets.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-Voronoi.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-AnimationEditMode.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-ChaosCore.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-UMGEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-MeshUtilitiesCommon.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-Networking.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-OpenColorIOWrapper.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-UELibSampleRate.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-RSA.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-ReliabilityHandlerComponent.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-TelemetryUtils.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-AdvancedPreviewScene.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-BlueprintEditorLibrary.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-SharedSettingsWidgets.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-KismetCompiler.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-KismetWidgets.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-SlateRHIRenderer.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-PropertyPath.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-SoundFieldRendering.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-AudioLinkEngine.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-ActionableMessage.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-AssetTools.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-MeshBuilder.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-CommonMenuExtensions.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-WidgetRegistration.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-PhysicsUtilities.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-ToolWidgets.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-SubobjectDataInterface.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-InterchangeEngine.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-InteractiveToolsFramework.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-NavigationSystem.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-StatusBar.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-InterchangeCore.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-BlueprintGraph.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-Localization.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-EditorSubsystem.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-Renderer.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-SourceControl.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-UnrealEdMessages.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-UncontrolledChangelists.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-EditorFramework.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-Documentation.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-EditorInteractiveToolsFramework.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-GeometryCore.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-DirectoryWatcher.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-SubobjectEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-MaterialBaking.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-TraceServices.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-IoStoreUtilities.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-TraceAnalysis.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-MovieSceneTracks.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-ClothingSystemRuntimeCommon.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-ToolMenus.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-PakFileUtilities.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-VREditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-MovieScene.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-ViewportInteraction.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-GameProjectGeneration.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-FoliageEdit.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-Foliage.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-AddContentDialog.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-LevelEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-EditorWidgets.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\libfbxsdk.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-PropertyEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-ImageWrapper.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-CurveEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-AnimGraph.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-Zen.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-SSL.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-IrisCore.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-Chaos.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-Kismet.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-UnrealEd.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-Core.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-Engine.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-AssetDefinition.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-PIEPreviewDeviceProfileSelector.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-DataLayerEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-StatsViewer.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-TimeManagement.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-ISMPool.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-StudioTelemetry.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\NNE\NNEDenoiser\Binaries\Win64\UnrealEditor-NNEDenoiserShaders.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\WindowsDeviceProfileSelector\Binaries\Win64\UnrealEditor-WindowsDeviceProfileSelector.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-LiveLinkInterface.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-SkeletalMeshUtilitiesCommon.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-SandboxFile.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-HierarchicalLODUtilities.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-TextureUtilitiesCommon.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-LevelSequence.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-ScriptDisassembler.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-CinematicCamera.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-JsonObjectGraph.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-SwarmInterface.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-AssetTagsEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-DevHttp.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-MaterialEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-IESFile.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-BSPUtils.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\tbbmalloc.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-Horde.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-ChaosVDRuntime.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-ClothingSystemRuntimeInterface.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-NNE.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-PhysicsCore.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-DeveloperSettings.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-StaticMeshDescription.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-PakFile.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-GraphEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-UMG.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-AppFramework.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-CookMetadata.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-MeshDescription.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-SkeletalMeshDescription.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-GameplayTags.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-AssetRegistry.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-EventLoop.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-CookOnTheFly.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-Landscape.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-HTTP.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-DerivedDataCache.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-SlateCore.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-Slate.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-CoreUObject.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-LiveCoding.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-NaniteBuilder.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Portal\LauncherChunkInstaller\Binaries\Win64\UnrealEditor-LauncherChunkInstaller.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Interchange\Runtime\Binaries\Win64\UnrealEditor-InterchangeCommon.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Enterprise\VariantManagerContent\Binaries\Win64\UnrealEditor-VariantManagerContent.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Animation\ACLPlugin\Binaries\Win64\UnrealEditor-ACLPlugin.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\ComputeFramework\Binaries\Win64\UnrealEditor-ComputeFramework.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-TextureBuildUtilities.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-AudioExtensions.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-StateStream.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-PacketHandler.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-EngineSettings.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-AnalyticsET.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-NetCore.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-JsonUtilities.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-Sockets.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-ImageCore.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-EngineMessages.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-TextureCompressor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-MaterialUtilities.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-AudioMixer.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-AudioLinkCore.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-DeveloperToolSettings.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-TypedElementFramework.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-FieldNotification.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-UniversalObjectLocator.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-MaterialShaderQualitySettings.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-SignalProcessing.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-TextureFormatASTC.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-TextureBuild.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-TurnkeySupport.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-LauncherServices.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-TargetPlatform.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-NetworkReplayStreaming.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-Icmp.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-TypedElementRuntime.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-Json.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-DesktopPlatform.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-MediaUtils.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-InstallBundleManager.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-PreLoadScreen.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-ApplicationCore.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-RenderCore.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-RHI.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-Projects.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-XmlParser.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\ThirdParty\ShaderConductor\Win64\ShaderConductor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-AudioPlatformConfiguration.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-Analytics.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\FX\Niagara\Binaries\Win64\UnrealEditor-NiagaraVertexFactories.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-ImageWriteQueue.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-CoreOnline.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\oo2tex_win64_2.9.5.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\oo2tex_win64_2.9.13.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\astcenc_thunk_win64_5.0.1.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\FX\Niagara\Binaries\Win64\UnrealEditor-NiagaraCore.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-GameplayDebugger.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-DataflowSimulation.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-SequenceRecorder.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-ClothingSystemEditorInterface.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-IoStoreOnDemandCore.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-RawMesh.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-Nanosvg.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Animation\DeformerGraph\Binaries\Win64\UnrealEditor-OptimusSettings.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\ChaosCaching\Binaries\Win64\UnrealEditor-ChaosCaching.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\PythonScriptPlugin\Binaries\Win64\UnrealEditor-PythonScriptPluginPreload.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\XGEController\Binaries\Win64\UnrealEditor-XGEController.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\UbaController\Binaries\Win64\UnrealEditor-UbaController.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-GameplayTasks.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-AudioMixerCore.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-Media.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\FastBuildController\Binaries\Win64\UnrealEditor-FastBuildController.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-InputCore.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-MoviePlayer.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-EditorAnalyticsSession.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-Cbor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\PlatformCrypto\Binaries\Win64\UnrealEditor-PlatformCrypto.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-RadAudioDecoder.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-BinkAudioDecoder.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-AdpcmAudioDecoder.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\ThirdParty\Ogg\Win64\VS2015\libogg_64.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-OpusAudioDecoder.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\ThirdParty\libsndfile\Win64\libsndfile-1.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-VorbisAudioDecoder.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-AnimationModifiers.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-AudioEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-MessageLog.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-Virtualization.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-StorageServerClient.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-StreamingFile.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-NetworkFile.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-Messaging.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-NaniteUtilities.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\SkeletalReduction\Binaries\Win64\UnrealEditor-SkeletalMeshReduction.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-MeshMergeUtilities.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-TextureFormatDXT.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-TextureFormat.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\tbb12.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-QuadricMeshReduction.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-MeshUtilities.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-NullInstallBundleManager.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-PinnedCommandList.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\AI\AISupport\Binaries\Win64\UnrealEditor-AISupportModule.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\ExampleDeviceProfileSelector\Binaries\Win64\UnrealEditor-ExampleDeviceProfileSelector.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\PlatformCrypto\Binaries\Win64\UnrealEditor-PlatformCryptoTypes.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\ThirdParty\Vorbis\Win64\VS2015\libvorbisfile_64.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\ThirdParty\Windows\WinPixEventRuntime\x64\WinPixEventRuntime.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-BuildSettings.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-TraceLog.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-CorePreciseFP.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-MeshBoneReduction.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-SourceCodeAccess.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-MeshReductionInterface.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-TargetDeviceServices.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-GeometryProcessingInterfaces.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-AutoRTFM.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-MoviePlayerProxy.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-AVIWriter.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\embree4.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-VirtualizationEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-CSVtoSVG.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-InputBindingEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-MergeActors.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-LocalizationService.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-LocalizationDashboard.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-DeviceProfileEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-ProjectTargetPlatformEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-SettingsEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-LegacyProjectLauncher.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-DeviceManager.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-AutomationWindow.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-ProjectSettingsViewer.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-PackagesDialog.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-StructViewer.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-LevelInstanceEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\oo2tex_win64_2.9.12.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\oo2tex_win64_2.9.11.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-ProfileVisualizer.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\LevelSequenceNavigatorBridge\Binaries\Win64\UnrealEditor-LevelSequenceNavigatorBridge.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\VirtualProduction\Takes\Binaries\Win64\UnrealEditor-TakeRecorderNamingTokens.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\VirtualProduction\Takes\Binaries\Win64\UnrealEditor-TakeRecorderSources.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\AudioSynesthesia\Binaries\Win64\UnrealEditor-AudioSynesthesiaEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Fab\Binaries\Win64\UnrealEditor-Fab.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Bridge\Binaries\Win64\UnrealEditor-Bridge.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Bridge\Binaries\Win64\UnrealEditor-MegascansPlugin.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-WebBrowser.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-CEF3Utils.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\CmdLinkServer\Binaries\Win64\UnrealEditor-CmdLinkServer.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\Windows\XInputDevice\Binaries\Win64\UnrealEditor-XInputDevice.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Editor\ContentBrowser\ContentBrowserClassDataSource\Binaries\Win64\UnrealEditor-ContentBrowserClassDataSource.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Editor\Localization\PortableObjectFileDataSource\Binaries\Win64\UnrealEditor-PortableObjectFileDataSource.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-CollectionManager.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Editor\ObjectMixer\LightMixer\Binaries\Win64\UnrealEditor-LightMixer.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Editor\UVEditor\Binaries\Win64\UnrealEditor-UVEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Editor\UVEditor\Binaries\Win64\UnrealEditor-UVEditorToolsEditorOnly.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Editor\UVEditor\Binaries\Win64\UnrealEditor-UVEditorTools.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Editor\WorldPartitionHLODUtilities\Binaries\Win64\UnrealEditor-WorldPartitionHLODUtilities.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Editor\UMGWidgetPreview\Binaries\Win64\UnrealEditor-UMGWidgetPreview.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Editor\StylusInput\Binaries\Win64\UnrealEditor-StylusInputDebugWidget.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Editor\SpeedTreeImporter\Binaries\Win64\UnrealEditor-SpeedTreeImporter.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Editor\SequencerAnimTools\Binaries\Win64\UnrealEditor-SequencerAnimTools.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Animation\ControlRig\Binaries\Win64\UnrealEditor-ControlRigEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-AnimationEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\MovieScene\LevelSequenceEditor\Binaries\Win64\UnrealEditor-LevelSequenceEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Editor\PluginBrowser\Binaries\Win64\UnrealEditor-PluginBrowser.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Editor\MobileLauncherProfileWizard\Binaries\Win64\UnrealEditor-MobileLauncherProfileWizard.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Editor\MaterialAnalyzer\Binaries\Win64\UnrealEditor-MaterialAnalyzer.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Editor\EditorDebugTools\Binaries\Win64\UnrealEditor-EditorDebugTools.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Editor\CurveEditorTools\Binaries\Win64\UnrealEditor-CurveEditorTools.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Editor\CryptoKeys\Binaries\Win64\UnrealEditor-CryptoKeys.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Editor\CryptoKeys\Binaries\Win64\UnrealEditor-CryptoKeysOpenSSL.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Editor\ColorGrading\Binaries\Win64\UnrealEditor-ColorGradingEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Editor\ObjectMixer\ObjectMixer\Binaries\Win64\UnrealEditor-ObjectMixerEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Editor\ChangelistReview\Binaries\Win64\UnrealEditor-ChangelistReview.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Editor\BlueprintHeaderView\Binaries\Win64\UnrealEditor-BlueprintHeaderView.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Cameras\GameplayCameras\Binaries\Win64\UnrealEditor-GameplayCamerasUncookedOnly.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Compression\OodleNetwork\Binaries\Win64\UnrealEditor-OodleNetworkHandlerComponent.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\NNE\NNEDenoiser\Binaries\Win64\UnrealEditor-NNEDenoiser.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\2D\Paper2D\Binaries\Win64\UnrealEditor-PaperTiledImporter.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\2D\Paper2D\Binaries\Win64\UnrealEditor-PaperSpriteSheetImporter.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\2D\Paper2D\Binaries\Win64\UnrealEditor-Paper2DEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-MeshPaint.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Tests\InterchangeTests\Binaries\Win64\UnrealEditor-InterchangeTestEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Tests\InterchangeTests\Binaries\Win64\UnrealEditor-InterchangeTests.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\MetaHuman\MetaHumanSDK\Binaries\Win64\UnrealEditor-MetaHumanSDKEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\MetaHuman\MetaHumanSDK\Binaries\Win64\UnrealEditor-MetaHumanSDKRuntime.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\FX\Cascade\Binaries\Win64\UnrealEditor-Cascade.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-DistCurveEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\FX\NiagaraFluids\Binaries\Win64\UnrealEditor-NiagaraFluids.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\FX\Niagara\Binaries\Win64\UnrealEditor-NiagaraEditorWidgets.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\FX\Niagara\Binaries\Win64\UnrealEditor-NiagaraBlueprintNodes.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Developer\VisualStudioSourceCodeAccess\Binaries\Win64\UnrealEditor-VisualStudioSourceCodeAccess.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Developer\VisualStudioCodeSourceCodeAccess\Binaries\Win64\UnrealEditor-VisualStudioCodeSourceCodeAccess.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Developer\UObjectPlugin\Binaries\Win64\UnrealEditor-UObjectPlugin.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Developer\RiderSourceCodeAccess\Binaries\Win64\UnrealEditor-RiderSourceCodeAccess.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Developer\SubversionSourceControl\Binaries\Win64\UnrealEditor-SubversionSourceControl.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Developer\ProjectLauncher\Binaries\Win64\UnrealEditor-CommonLaunchExtensions.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Developer\ProjectLauncher\Binaries\Win64\UnrealEditor-ProjectLauncher.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Developer\PluginUtils\Binaries\Win64\UnrealEditor-PluginUtils.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Developer\NamingTokens\Binaries\Win64\UnrealEditor-NamingTokensUncookedOnly.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Editor\EngineAssetDefinitions\Binaries\Win64\UnrealEditor-EngineAssetDefinitions.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Developer\GitSourceControl\Binaries\Win64\UnrealEditor-GitSourceControl.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Developer\N10XSourceCodeAccess\Binaries\Win64\UnrealEditor-N10XSourceCodeAccess.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Developer\DumpGPUServices\Binaries\Win64\UnrealEditor-DumpGPUServices.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Developer\CLionSourceCodeAccess\Binaries\Win64\UnrealEditor-CLionSourceCodeAccess.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Developer\AnimationSharing\Binaries\Win64\UnrealEditor-AnimationSharingEd.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\GeometryCollectionPlugin\Binaries\Win64\UnrealEditor-GeometryCollectionDepNodes.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\GeometryCollectionPlugin\Binaries\Win64\UnrealEditor-GeometryCollectionNodes.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\GeometryCollectionPlugin\Binaries\Win64\UnrealEditor-GeometryCollectionSequencer.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\GeometryCollectionPlugin\Binaries\Win64\UnrealEditor-GeometryCollectionTracks.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\GeometryCollectionPlugin\Binaries\Win64\UnrealEditor-GeometryCollectionEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\MeshModelingToolsetExp\Binaries\Win64\UnrealEditor-GeometryProcessingAdapters.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\LocalizableMessage\Binaries\Win64\UnrealEditor-LocalizableMessageBlueprint.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\LocalizableMessage\Binaries\Win64\UnrealEditor-LocalizableMessage.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\GeometryDataflow\Binaries\Win64\UnrealEditor-GeometryDataflowNodes.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\EditorDataStorageFeatures\Binaries\Win64\UnrealEditor-TedsSettings.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\EditorDataStorageFeatures\Binaries\Win64\UnrealEditor-TedsRevisionControl.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\EditorDataStorageFeatures\Binaries\Win64\UnrealEditor-TedsPropertyEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\EditorDataStorageFeatures\Binaries\Win64\UnrealEditor-TedsDebugger.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\EditorDataStorageFeatures\Binaries\Win64\UnrealEditor-TedsContentBrowser.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\EditorDataStorageFeatures\Binaries\Win64\UnrealEditor-TedsQueryStack.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\EditorDataStorageFeatures\Binaries\Win64\UnrealEditor-TedsAssetData.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\EditorDataStorage\Binaries\Win64\UnrealEditor-TedsUI.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-MassEntityDebugger.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\EditorDataStorage\Binaries\Win64\UnrealEditor-TedsCore.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-MassEntityEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\ChaosSolverPlugin\Binaries\Win64\UnrealEditor-ChaosSolverEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\DML\x64\DirectML.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Cameras\GameplayCameras\Binaries\Win64\UnrealEditor-GameplayCameras.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\NNE\NNERuntimeORT\Binaries\ThirdParty\Onnxruntime\Win64\onnxruntime.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\FX\Niagara\Binaries\Win64\UnrealEditor-NiagaraEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\MovieScene\TemplateSequence\Binaries\Win64\UnrealEditor-TemplateSequence.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Cameras\EngineCameras\Binaries\Win64\UnrealEditor-EngineCameras.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\AI\EnvironmentQueryEditor\Binaries\Win64\UnrealEditor-EnvironmentQueryEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\2D\Paper2D\Binaries\Win64\UnrealEditor-Paper2D.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\NNEEditorOnnxTools.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-NNEEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\NNE\NNERuntimeORT\Binaries\Win64\UnrealEditor-NNERuntimeORT.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\FX\NiagaraSimCaching\Binaries\Win64\UnrealEditor-NiagaraSimCachingEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\VirtualProduction\Takes\Binaries\Win64\UnrealEditor-CacheTrackRecorder.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-DataHierarchyEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-SessionFrontend.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-SparseVolumeTexture.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Developer\PropertyAccessNode\Binaries\Win64\UnrealEditor-PropertyAccessNode.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Developer\AnimationSharing\Binaries\Win64\UnrealEditor-AnimationSharing.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\SequenceNavigator\Binaries\Win64\UnrealEditor-SequenceNavigator.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\PythonScriptPlugin\Binaries\Win64\UnrealEditor-PythonScriptPlugin.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Editor\ContentBrowser\ContentBrowserFileDataSource\Binaries\Win64\UnrealEditor-ContentBrowserFileDataSource.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\FullBodyIK\Binaries\Win64\UnrealEditor-FullBodyIK.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-PixelInspectorModule.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-MainFrame.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-UndoHistoryEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-UndoHistory.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-TranslationEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-LocalizationCommandletExecution.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\VirtualProduction\Takes\Binaries\Win64\UnrealEditor-TakeRecorder.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\VirtualProduction\Takes\Binaries\Win64\UnrealEditor-TakeTrackRecorders.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\Synthesis\Binaries\Win64\UnrealEditor-Synthesis.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\StateTree\Binaries\Win64\UnrealEditor-StateTreeTestSuite.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\StateTree\Binaries\Win64\UnrealEditor-StateTreeEditorModule.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\Metasound\Binaries\Win64\UnrealEditor-MetasoundEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\Metasound\Binaries\Win64\UnrealEditor-MetasoundEngine.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Experimental\ChaosCaching\Binaries\Win64\UnrealEditor-ChaosCachingEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\StateTree\Binaries\Win64\UnrealEditor-StateTreeModule.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\FX\NiagaraSimCaching\Binaries\Win64\UnrealEditor-NiagaraSimCaching.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-HotReload.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\VirtualProduction\Takes\Binaries\Win64\UnrealEditor-TakesCore.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\ResonanceAudio\Binaries\Win64\UnrealEditor-ResonanceAudio.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\Metasound\Binaries\Win64\UnrealEditor-MetasoundStandardNodes.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\FX\Niagara\Binaries\Win64\UnrealEditor-NiagaraAnimNotifies.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\VirtualProduction\Takes\Binaries\Win64\UnrealEditor-TakeMovieScene.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Developer\NamingTokens\Binaries\Win64\UnrealEditor-NamingTokens.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\PropertyBindingUtils\Binaries\Win64\UnrealEditor-PropertyBindingUtilsEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\PropertyAccess\Binaries\Win64\UnrealEditor-PropertyAccessEditor.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Runtime\SignificanceManager\Binaries\Win64\UnrealEditor-SignificanceManager.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Plugins\Editor\ProxyLODPlugin\Binaries\Win64\UnrealEditor-ProxyLODMeshReduction.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-MetalShaderFormat.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\metalirconverter.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\ThirdParty\ShaderConductor\Win64\dxcompiler.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\ThirdParty\ShaderConductor\Win64\dxil.dll
+D:\CaitlinUni\Engine\UE_5.6\Engine\Binaries\Win64\UnrealEditor-Persona.dll</Modules>
+	</RuntimeProperties>
+	<PlatformProperties>
+		<PlatformIsRunningWindows>1</PlatformIsRunningWindows>
+		<PlatformIsRunningWine>false</PlatformIsRunningWine>
+		<PlatformSupportsWindows11>true</PlatformSupportsWindows11>
+		<IsRunningOnBattery>true</IsRunningOnBattery>
+		<IsUsingBatterySaver>false</IsUsingBatterySaver>
+		<PlatformCallbackResult>0</PlatformCallbackResult>
+		<CrashTrigger>0</CrashTrigger>
+	</PlatformProperties>
+	<EngineData>
+		<MatchingDPStatus>NoneNo errors</MatchingDPStatus>
+		<RHI.IntegratedGPU>false</RHI.IntegratedGPU>
+		<RHI.DriverDenylisted>false</RHI.DriverDenylisted>
+		<RHI.D3DDebug>false</RHI.D3DDebug>
+		<RHI.DRED>false</RHI.DRED>
+		<RHI.DREDMarkersOnly>false</RHI.DREDMarkersOnly>
+		<RHI.DREDContext>false</RHI.DREDContext>
+		<RHI.Aftermath>true</RHI.Aftermath>
+		<RHI.RHIName>D3D12</RHI.RHIName>
+		<RHI.AdapterName>NVIDIA GeForce GTX 1660 Ti</RHI.AdapterName>
+		<RHI.UserDriverVersion>616.64</RHI.UserDriverVersion>
+		<RHI.InternalDriverVersion>32.0.16.1664</RHI.InternalDriverVersion>
+		<RHI.DriverDate>8-24-2026</RHI.DriverDate>
+		<RHI.FeatureLevel>SM6</RHI.FeatureLevel>
+		<RHI.GPUVendor>NVIDIA</RHI.GPUVendor>
+		<RHI.DeviceId>2191</RHI.DeviceId>
+		<DeviceProfile.Name>WindowsEditor</DeviceProfile.Name>
+		<Platform.AppHasFocus>true</Platform.AppHasFocus>
+	</EngineData>
+	<GameData>
+</GameData>
+	<EnabledPlugins>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Chaos Cloth&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Command Link Server&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 50,
+&quot;VersionName&quot;: &quot;2025.0.1&quot;,
+&quot;FriendlyName&quot;: &quot;Bridge&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;Chaos Visual Debugger&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Enhanced Input&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;FastBuild Controller&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Chaos Insights&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;IoStore Insights&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Mass Insights&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Mesh Painting&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 14,
+&quot;VersionName&quot;: &quot;0.0.14&quot;,
+&quot;FriendlyName&quot;: &quot;Fab&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;RDG Insights&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;TraceUtilities&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;UBA Controller&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;World Metrics&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;XGE Controller&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Animation Modifier Library&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Animation Data&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Blendspace Motion Analysis&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Control Rig Modules&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Control Rig Spline&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Animation Insights&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Control Rig&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 30100,
+&quot;VersionName&quot;: &quot;3.1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Animation Compression Library&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.9&quot;,
+&quot;FriendlyName&quot;: &quot;Deformer Graph&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 10,
+&quot;VersionName&quot;: &quot;10.2.7&quot;,
+&quot;FriendlyName&quot;: &quot;RigLogic Plugin v10.3.0&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Tweening Utils&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Datasmith Content&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 131,
+&quot;VersionName&quot;: &quot;1.3.1&quot;,
+&quot;FriendlyName&quot;: &quot;glTF Exporter&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Variant Manager&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Variant Manager Content&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Alembic Importer&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 2,
+&quot;VersionName&quot;: &quot;2.0&quot;,
+&quot;FriendlyName&quot;: &quot;Android Media Player&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Skeletal Mesh Editing Tools&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;IK Rig&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 2,
+&quot;VersionName&quot;: &quot;2.0&quot;,
+&quot;FriendlyName&quot;: &quot;AVF Media Player&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Image Sequence Media Player&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Media Compositing&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 0,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;Media Plate&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Media Player Editor&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;WebM Video Player&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 2,
+&quot;VersionName&quot;: &quot;2.0&quot;,
+&quot;FriendlyName&quot;: &quot;WMF Media Player&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;TCP Messaging&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;Actor Sequence (Experimental)&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Level Sequence Editor&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Sequencer Scripting&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;Template Sequence&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Interchange Editor&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Interchange Framework Assets&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;UDP Messaging&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Interchange Framework&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Camera Calibration Core&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Actor Layer Utilities&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;AndroidFileServer&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Android Device Profile Selector&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Android Movie Player&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;Android Runtime Permission&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Apple Image Utils&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Apple Movie Player&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Asset Tags&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;ArchVis Character&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Audio Capture&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Audio Synesthesia&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;AudioWidgets&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Cable Component&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Chunk Downloader&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.9&quot;,
+&quot;FriendlyName&quot;: &quot;Compute Framework&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Example Device Profile Selector&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Geometry Cache&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Custom Mesh Component&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Take Recorder&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Google Cloud Messaging&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;GooglePAD&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;Geometry Processing&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Input Debugging&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;IOS Device Profile Selector&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Linux Device Profile Selector&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Mobile Location Services Blueprints Library&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;Mesh Modeling Toolset&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 2,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Groom&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;MetaSound&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;MsQuic Runtime Plugin&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Mobile Patching Utilities&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Procedural Mesh Component&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Property Access Editor&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;PropertyBindingUtils&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;RigVM&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Significance Manager&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;SoundFields&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;StateTree&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Wave Tables&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Resonance Audio&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Windows Device Profile Selector&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Windows Movie Player&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Movie Player for WebM files&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.1&quot;,
+&quot;FriendlyName&quot;: &quot;Synthesis and DSP Effects&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Batch Renamer&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;Automation Utilities&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1&quot;,
+&quot;FriendlyName&quot;: &quot;BackChannel&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;ChaosCaching&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;Chaos Niagara&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;ChaosEditor&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;Chaos Solver&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;ChaosUserDataPT&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;CharacterAI&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;Editor DataflowGraph&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;TEDS: Editor Data Storage&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;TEDS: Editor Data Storage Features&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Editor Performance&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Editor Telemetry&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;Fracture&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Full Body IK&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;Geometry Dataflow Nodes&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;GeometryFlow&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Level Sequence Navigator Bridge&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Localizable Message&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Low-level network trace Plugin&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;Experimental Mesh Modeling Toolset&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;NFORDenoise&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;Planar Cut&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Platform Cryptography Plugin&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Editor Telemetry&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Python Editor Script Plugin&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Sequence Navigator&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Skeletal Mesh Simplifier (Early Access)&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;Geometry&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;Tool Presets&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Animation Sharing&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;CodeLite Integration&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 2,
+&quot;VersionName&quot;: &quot;2.0&quot;,
+&quot;FriendlyName&quot;: &quot;CLion Integration&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Dump GPU Services&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;10X Editor Integration&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 14,
+&quot;VersionName&quot;: &quot;1.4&quot;,
+&quot;FriendlyName&quot;: &quot;Git&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;KDevelop Integration&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;NamingTokens&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Linux Compiler-only Integration&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Perforce&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 110,
+&quot;VersionName&quot;: &quot;1.11.0&quot;,
+&quot;FriendlyName&quot;: &quot;Plastic SCM&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;PIX on Windows GPU Capture Plugin&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Plugin Utilities&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;Project Launcher&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Property Access Node&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Subversion&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;RenderDoc Plugin&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 2,
+&quot;VersionName&quot;: &quot;1.7&quot;,
+&quot;FriendlyName&quot;: &quot;Rider Integration&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Oodle Texture&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;UObject Example Plugin&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Visual Studio Code Integration&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Visual Studio Integration&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Niagara&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;NiagaraFluids&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;XCode Integration&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Cascade Editor&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;NiagaraSimCaching&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;NNERuntimeORT&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;EOS Shared&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Online Base&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Online Services&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Online Subsystem&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;MetaHuman SDK&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Online Subsystem Utils&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Online Subsystem NULL&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Interchange Tests&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;AISupport&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Paper2D&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;Camera Shake Previewer&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;NNEDenoiser&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Environment Query Editor&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Oodle Network&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;Engine Cameras&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;Gameplay Cameras&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Asset Manager Editor&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Blueprint C++ Header Preview&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Changelist Reviews&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Color Grading&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;CryptoKeys&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Curve Editor Tools&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Data Validation&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;EditorDebugTools&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Engine Asset Definitions&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Facial Animation Bulk Importer&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;GeometryMode&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Mac Graphics Switching&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Material Analyzer&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;Mesh LOD Toolset&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Wizard for mobile packaging scenarios&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;Modeling Tools Editor Mode&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Plugin Browser&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;GameplayTagsEditor&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;Proxy LOD Plugin (Experimental)&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Sequencer Anim Tools&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;SpeedTree Importer&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 2,
+&quot;VersionName&quot;: &quot;2.0&quot;,
+&quot;FriendlyName&quot;: &quot;Stylus &amp; Tablet Plugin&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;UMG Widget Preview&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;World Partition HLOD Utilities&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Launcher Chunk Installer&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Editor Scripting Utilities&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 2,
+&quot;VersionName&quot;: &quot;0.2&quot;,
+&quot;FriendlyName&quot;: &quot;UVEditor&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Online Subsystem iOS&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Light Mixer&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;CompositeCore&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Online Subsystem GooglePlay&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Object Mixer&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Content Browser - Asset Data Source&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Portable Object File Data Source&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Content Browser - Class Data Source&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;Content Browser - File Data Source&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;0.1&quot;,
+&quot;FriendlyName&quot;: &quot;BaseCharacterFXEditor&quot;
+}</Plugin>
+		<Plugin>{
+&quot;Version&quot;: 1,
+&quot;VersionName&quot;: &quot;1.0&quot;,
+&quot;FriendlyName&quot;: &quot;XInput Device&quot;
+}</Plugin>
+	</EnabledPlugins>
+</FGenericCrashContext>
